@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>중학교 3학년 수학 개념 한눈에 총정리</title>
+<style>
+:root{--bg:#F6F8F7;--panel:#fff;--ink:#16233B;--body:#33415C;--muted:#6B7A90;--line:#DCE6E2;--ls:#E9EFED;--amber:#B45309;--as:#FEF3E2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;background:var(--bg);color:var(--body);line-height:1.62}
+.m{font-family:Georgia,"Times New Roman",serif;font-style:italic;color:var(--ink)}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:#2563EB;z-index:9}
+.layout{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:250px 1fr}
+@media(max-width:900px){.layout{grid-template-columns:1fr}}
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;padding:22px 14px 40px 24px;border-right:1px solid var(--line)}
+@media(max-width:900px){.side{position:static;height:auto;border:0;border-bottom:1px solid var(--line);padding:16px}}
+.side h4{font-size:11px;color:var(--muted);margin:4px 0 12px}
+.tc{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ink);padding:8px 10px}
+.tc i{width:8px;height:8px;border-radius:50%}
+.side ul{list-style:none;margin:0 0 8px;padding:0 0 0 26px}
+.side a{display:block;font-size:12.5px;color:var(--muted);text-decoration:none;padding:4px 8px;border-radius:6px}
+.side a:hover,.side a.on{background:var(--ls);color:var(--ink)}.side a.on{font-weight:700}
+main{padding:36px 28px 100px}@media(max-width:600px){main{padding:24px 14px 80px}}
+.cb{display:flex;align-items:baseline;gap:12px;margin:50px 0 6px}.cb:first-child{margin-top:6px}
+.cb span{font-size:13px;font-weight:700;color:#fff;padding:4px 10px;border-radius:20px}.cb h2{margin:0;font-size:21px;color:var(--ink)}
+.cs{margin:0 0 22px;color:var(--muted);font-size:13.5px}
+.concept{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:16px;scroll-margin-top:18px}
+.ch{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.cn{font-size:12px;font-weight:800;color:#fff;background:var(--a);width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center}
+.concept h3{margin:0;font-size:16.5px;color:var(--ink)}
+.def{font-size:14.3px}.def p{margin:0 0 8px}.def ul{margin:6px 0;padding-left:20px}.def li{margin:3px 0}
+.f{background:var(--s);border-left:3px solid var(--a);border-radius:0 8px 8px 0;padding:10px 14px;margin:10px 0;overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.5px}th,td{border:1px solid var(--line);padding:6px 8px;text-align:center}th{background:var(--ls);color:var(--ink)}
+.tip{margin-top:10px;font-size:12.8px;padding:9px 12px;background:var(--as);color:#7C4A0A;border-radius:8px;border-left:3px solid var(--amber)}
+details{margin-top:12px;border:1px dashed var(--line);border-radius:10px;background:#FBFDFC;padding:0 14px}
+summary{cursor:pointer;padding:10px 0;font-size:13.3px;font-weight:700;color:var(--a)}
+.eb{padding:0 0 12px;font-size:13.5px}.eb p{margin:5px 0}
+.lab{display:flex;flex-direction:column;align-items:center;margin:4px 0 14px;padding:12px;background:var(--s);border-radius:12px}
+.lab svg{width:100%;max-width:340px;height:auto;background:#fff;border-radius:8px}.lab text{font-family:system-ui,sans-serif}
+.bd{font-size:10.5px;font-weight:700;color:#fff;background:var(--a);border-radius:7px;padding:3px 9px;margin-bottom:8px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:10px;font-size:12.5px}
+.ctl label{display:flex;align-items:center;gap:6px}.ctl input{width:105px;accent-color:var(--a)}.ctl b{min-width:30px;color:var(--ink)}
+.ro{margin-top:8px;font-size:12.8px;text-align:center;background:#fff;border-radius:8px;padding:8px 12px;width:100%;max-width:420px}
+.rt{white-space:nowrap}
+.rs{display:none}
+.rr{display:inline-block;position:relative;margin-left:.72em;padding:0 .14em 0 .1em;border-top:1.4px solid currentColor;line-height:1.2}
+.rr::before{content:"";position:absolute;left:-.68em;top:-1.4px;bottom:0;width:.68em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 20' preserveAspectRatio='none'%3E%3Cpath d='M.6 12.5L2.6 11L5.2 18.4L9.7 .8' fill='none' stroke='%23000' stroke-width='1.6' stroke-linejoin='miter' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat 0 0/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 20' preserveAspectRatio='none'%3E%3Cpath d='M.6 12.5L2.6 11L5.2 18.4L9.7 .8' fill='none' stroke='%23000' stroke-width='1.6' stroke-linejoin='miter' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat 0 0/100% 100%}
+/* intro: 칠판 위에 자라나는 제곱근 나선 */
+.intro{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;align-items:flex-end;background:radial-gradient(110% 90% at 68% 42%,#2F6152 0%,#1E3E36 52%,#12262A 100%);color:#EEF4EA;box-shadow:inset 0 0 180px rgba(0,0,0,.5)}
+.intro canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}.intro canvas.dg{cursor:grabbing}
+.iw{position:relative;z-index:2;width:min(100%,580px);padding:clamp(22px,5vw,64px);pointer-events:none}
+.iw a,.iw button{pointer-events:auto}
+.iw>*{opacity:0;animation:rs .9s cubic-bezier(.22,.61,.36,1) forwards}
+.iw>:nth-child(2){animation-delay:.1s}.iw>:nth-child(3){animation-delay:.2s}.iw>:nth-child(4){animation-delay:.3s}.iw>:nth-child(5){animation-delay:.4s}.iw>:nth-child(6){animation-delay:.5s}.iw>:nth-child(7){animation-delay:.6s}.iw>:nth-child(8){animation-delay:.7s}
+@keyframes rs{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.ey2{font-size:11px;letter-spacing:.28em;color:#F2D58A;font-weight:700}
+.iw h1{margin:14px 0 8px;font:700 clamp(48px,9vw,96px)/1.02 Georgia,"Noto Serif KR",serif;letter-spacing:-.03em;color:#F7F4EA;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.iw h1 em{display:block;margin-top:10px;font:400 clamp(17px,2.6vw,26px)/1.3 "Noto Sans KR",system-ui,sans-serif;font-style:normal;color:#BFD8CC}
+.cp{margin:0;font-size:13.5px;color:#C9DDD3;max-width:440px}
+.rd{display:flex;width:fit-content;max-width:100%;align-items:center;gap:12px;margin:20px 0 18px;padding:11px 14px;border-radius:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.rd .v{font:600 19px Georgia,serif;min-width:170px}.rd .t{display:block;margin-top:2px;font:400 12px "Noto Sans KR",system-ui,sans-serif;color:#BFD8CC}
+.rd button{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#F7F4EA;font-size:18px;line-height:1;cursor:pointer}.rd button:hover{background:rgba(255,255,255,.16)}
+.go2{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:40px;background:#F6F1DF;color:#1B3A32;text-decoration:none;font-weight:700;font-size:14px;transition:transform .25s}.go2:hover{transform:translateY(-2px)}.go2 i{font-style:normal;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+.hint{margin-top:16px;font-size:11.5px;color:#9FBDB0}
+.st{display:flex;gap:14px;margin-top:6px;font-size:11.5px;color:#9FBDB0;letter-spacing:.04em}.st span+span::before{content:"·";margin-right:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.iw>*{animation:none;opacity:1}.go2 i{animation:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<section class="intro" id="intro">
+  <canvas id="ic"></canvas>
+  <div class="iw">
+    <div class="ey2">GRADE 3 · MATHEMATICS</div>
+    <h1>중3 수학<em>개념 한눈에 총정리</em></h1>
+    <p class="cp">직각삼각형을 한 변이 1이 되도록 이어 붙이면 √2, √3, √4 … 가 차례로 나타납니다. (테오도로스의 나선)</p>
+    <div class="rd"><button id="ib1" aria-label="삼각형 하나 줄이기">‹</button><div><div class="v" id="irv"></div><span class="t" id="irt"></span></div><button id="ib2" aria-label="삼각형 하나 늘리기">›</button><button id="ib3" aria-label="다시 그리기">↺</button></div>
+    <a class="go2" href="#ch1">총정리 시작하기 <i>↓</i></a>
+    <div class="hint">화면을 끌면 돌아가고, 점에 가까이 가면 그 길이가 보여요</div>
+    <div class="st" id="ist"></div>
+    <div class="hint">상무고등학교 · 유환수 선생님 자료</div>
+  </div>
+</section>
+
+<div class="layout">
+<nav class="side"><h4>목차</h4><div id="toc"></div></nav>
+<main>
+
+<div class="cb" id="ch1"><span style="background:#2563EB">Ⅰ</span><h2>실수와 식의 계산</h2></div><p class="cs">제곱근부터 실수, 근호의 계산까지</p>
+<section class="concept" id="c1" style="--a:#2563EB;--s:#EAF1FE"><div class="ch"><span class="cn">1</span><h3>제곱근의 뜻과 성질</h3></div>
+<div class="lab" id="L1"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 300 70"></svg><div class="ctl"><label>a <input type="range" name="a" min="0" max="30" step="1" value="5"><b></b></label></div><div class="ro"></div></div>
+<div class="def"><p><b>제곱근:</b> 제곱해서 <span class="m">a</span>가 되는 수. <span class="m">a&gt;0</span>이면 양·음 두 개(절댓값 같고 부호 반대), <span class="m">a=0</span>이면 0 하나, <span class="m">a&lt;0</span>이면 없다.</p>
+<div class="f"><span class="m">√(a²)=|a|</span> → <span class="m">a&gt;0</span>이면 <span class="m">a</span>, <span class="m">a&lt;0</span>이면 <span class="m">−a</span></div>
+<ul><li>양수 제곱근: 근호 안 숫자가 클수록 크다 (<span class="m">√3&lt;√5</span>)</li><li>음수 제곱근: 근호 안 숫자가 클수록 작다 (<span class="m">−√5&lt;−√3</span>)</li></ul></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. √((−3)²) + (−√5)² 의 값은?</b></p><p>A. 3 + 5 = <b>8</b> (근호를 풀 때 숫자는 그대로, 부호는 근호 앞의 부호)</p></div></details></section>
+
+<section class="concept" id="c2" style="--a:#2563EB;--s:#EAF1FE"><div class="ch"><span class="cn">2</span><h3>무리수와 근호의 계산</h3></div>
+<div class="def"><p><b>실수 = 유리수 + 무리수.</b> 무리수는 분수로 나타낼 수 없는 수(순환하지 않는 무한소수, π, 근호를 못 없애는 제곱근).</p>
+<div class="f"><span class="m">√a·√b=√(ab)</span>, <span class="m">√a÷√b=√(a/b)</span> (<span class="m">a,b&gt;0</span>)<br><span class="m">m√a ± n√a=(m±n)√a</span></div>
+<p><b>분모의 유리화:</b> 분모의 근호 부분을 분자·분모에 곱한다. 예) <span class="m">3/√2 = 3√2/2</span></p>
+<p>무리수 = 정수부분 + 소수부분 (<span class="m">0≤소수부분&lt;1</span>) → 소수부분 = 무리수 − 정수부분</p></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. √5의 정수부분과 소수부분은?</b></p><p>A. 2&lt;√5&lt;3 이므로 정수부분 2, 소수부분 <b>√5−2</b></p></div></details></section>
+
+<section class="concept" style="--a:#2563EB;--s:#EAF1FE"><div class="ch"><span class="cn"></span><h3>무리수를 수직선 위에 나타내기</h3></div><div class="lab" id="L8"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 300 190"></svg><div class="ctl"><label>가로 a <input type="range" name="a" min="1" max="3" step="1" value="1"><b></b></label><label>세로 b <input type="range" name="b" min="1" max="3" step="1" value="1"><b></b></label></div><div class="ro"></div></div><div class="def"><p>직각삼각형의 빗변 <span class="m">√(a²+b²)</span>을 구하고, 그 길이를 반지름으로 하는 호와 수직선의 교점으로 무리수를 나타낸다.</p><ul><li>실수는 수직선 위의 점과 일대일 대응하고, 두 실수 사이에는 무수히 많은 실수가 있다.</li><li>실수의 대소: 부호 확인, 두 수의 차의 부호, 제곱근의 값 대입.</li></ul></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. √2와 1.5의 크기를 비교하시오.</b></p><p>A. (√2)²=2, 1.5²=2.25이므로 <b>√2&lt;1.5</b></p></div></details></section>
+<section class="concept" style="--a:#2563EB;--s:#EAF1FE"><div class="ch"><span class="cn"></span><h3>제곱근의 곱셈·나눗셈, 덧셈·뺄셈</h3></div><div class="def"><div class="f"><span class="m">√a·√b=√(ab)</span> &nbsp; <span class="m">√a÷√b=√(a/b)</span> &nbsp; <span class="m">a√b=√(a²b)</span> (a,b&gt;0)<br><span class="m">m√a ± n√a=(m±n)√a</span> (근호 안이 같을 때만)</div><p>근호 안은 가능한 한 작은 자연수가 되게 간단히 한다. 예) <span class="m">√12=2√3</span></p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. √12+√27−√3을 계산하시오.</b></p><p>A. 2√3+3√3−√3=<b>4√3</b></p></div></details></section>
+<section class="concept" style="--a:#2563EB;--s:#EAF1FE"><div class="ch"><span class="cn"></span><h3>분모의 유리화</h3></div><div class="def"><div class="f"><span class="m">a/√b = a√b/b</span> &nbsp; <span class="m">a/(c√b) = a√b/(cb)</span></div><p>분모에 근호가 있으면 분모의 근호 부분을 분자·분모에 곱해 분모를 유리수로 만든다.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 6/√3을 유리화하시오.</b></p><p>A. 6√3/3=<b>2√3</b></p></div></details></section>
+<section class="concept" style="--a:#2563EB;--s:#EAF1FE"><div class="ch"><span class="cn"></span><h3>제곱근표 읽기</h3></div><div class="def"><p>제곱근표에서는 왼쪽 세로줄(앞 두 자리)과 위쪽 가로줄(셋째 자리)이 만나는 칸을 읽는다. 예) <span class="m">√5.73</span> → 5.7행 3열 → 2.394</p><p>표에 없는 수는 <span class="m">a×10^(짝수)</span> 꼴로 바꾼다. 예) <span class="m">√120=√(1.20×10²)=10√1.20</span></p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. √573의 값은? (√5.73=2.394)</b></p><p>A. √573=√(5.73×10²)=10√5.73=<b>23.94</b></p></div></details></section>
+<div class="cb" id="ch2"><span style="background:#059669">Ⅱ</span><h2>다항식의 곱셈과 인수분해</h2></div><p class="cs">곱셈공식과 인수분해는 서로 거꾸로</p>
+<section class="concept" id="c3" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn">3</span><h3>곱셈공식</h3></div>
+<div class="lab" id="L2"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 280 200"></svg><div class="ctl"><label>a <input type="range" name="a" min="1" max="6" step="1" value="3"><b></b></label><label>b <input type="range" name="b" min="1" max="6" step="1" value="2"><b></b></label></div><div class="ro"></div></div>
+<div class="def"><div class="f"><span class="m">(a+b)²=a²+2ab+b²</span><br><span class="m">(a−b)²=a²−2ab+b²</span><br><span class="m">(a+b)(a−b)=a²−b²</span><br><span class="m">(x+a)(x+b)=x²+(a+b)x+ab</span><br><span class="m">(ax+b)(cx+d)=acx²+(ad+bc)x+bd</span></div>
+<p>변형: <span class="m">a²+b²=(a+b)²−2ab=(a−b)²+2ab</span>, <span class="m">(a+b)²=(a−b)²+4ab</span></p></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. a+b=5, ab=3일 때 a²+b²은?</b></p><p>A. (a+b)²−2ab = 25−6 = <b>19</b></p></div></details></section>
+
+<section class="concept" id="c4" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn">4</span><h3>인수분해</h3></div>
+<div class="def"><p>인수분해는 전개의 반대 과정. 공통인수가 있으면 먼저 묶는다: <span class="m">ma+mb=m(a+b)</span></p>
+<div class="f"><span class="m">a²±2ab+b²=(a±b)²</span><br><span class="m">a²−b²=(a+b)(a−b)</span><br><span class="m">x²+(a+b)x+ab=(x+a)(x+b)</span><br><span class="m">acx²+(ad+bc)x+bd=(ax+b)(cx+d)</span></div>
+<ul><li>복잡한 식: 공통부분을 문자로 <b>치환</b> → 인수분해 → 되돌리기</li><li>항이 4개: 2-2로 짝짓기 또는 3-1로 짝짓기(완전제곱식−제곱)</li></ul></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. x²−5x+6을 인수분해하시오.</b></p><p>A. 곱이 6, 합이 −5인 두 수는 −2, −3 → <b>(x−2)(x−3)</b></p></div></details></section>
+
+<section class="concept" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn"></span><h3>곱셈공식으로 분모의 유리화</h3></div><div class="def"><p>분모가 두 수의 합 또는 차일 때, 가운데 부호만 반대인 수를 분자·분모에 곱한다.</p><div class="f"><span class="m">1/(√a+√b) = (√a−√b)/(a−b)</span></div><p>이 때 <span class="m">(a+b)(a−b)=a²−b²</span>을 이용해 분모의 근호가 없어진다.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 1/(√3+1)을 유리화하시오.</b></p><p>A. (√3−1)/((√3+1)(√3−1))=(√3−1)/2 → <b>(√3−1)/2</b></p></div></details></section>
+<section class="concept" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn"></span><h3>인수분해 공식 눈으로 확인하기</h3></div><div class="lab" id="L9"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 260 200"></svg><div class="ctl"><label>a <input type="range" name="a" min="1" max="5" step="1" value="2"><b></b></label><label>b <input type="range" name="b" min="1" max="5" step="1" value="3"><b></b></label></div><div class="ro"></div></div><div class="def"><div class="f"><span class="m">x²+(a+b)x+ab=(x+a)(x+b)</span></div><p><b>완전제곱식:</b> <span class="m">(a+b)²</span>, <span class="m">k(a+b)²</span> 꼴. 인수의 개수는 각 인수의 (지수+1)의 곱이다.</p></div></section>
+<section class="concept" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn"></span><h3>복잡한 식의 인수분해</h3></div><div class="def"><ul><li>공통인수로 묶은 뒤 공식 사용</li><li>공통부분은 <b>치환</b>했다가 되돌린다</li><li>항이 4개: 2-2 짝짓기 또는 3-1 짝짓기</li></ul></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. (x+1)²−5(x+1)+6, x²−y²+x+y를 인수분해하시오.</b></p><p>A. x+1=A로 치환: A²−5A+6=(A−2)(A−3)=<b>(x−1)(x−2)</b><br>(x+y)(x−y)+(x+y)=<b>(x+y)(x−y+1)</b></p></div></details></section>
+<section class="concept" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn"></span><h3>인수분해의 활용</h3></div><div class="def"><p>수의 계산은 공식을 거꾸로 써서 간단히 하고, 식의 값은 식을 먼저 인수분해한 뒤 문자의 값을 대입한다.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 101²−99²의 값은?</b></p><p>A. (101+99)(101−99)=200×2=<b>400</b></p></div></details></section>
+<div class="cb" id="ch3"><span style="background:#7C3AED">Ⅲ</span><h2>이차방정식</h2></div><p class="cs">풀이 방법 네 가지와 근의 개수</p>
+<section class="concept" id="c5" style="--a:#7C3AED;--s:#F1EAFE"><div class="ch"><span class="cn">5</span><h3>이차방정식의 풀이</h3></div>
+<div class="def"><p><span class="m">ax²+bx+c=0</span> (<span class="m">a≠0</span>)</p>
+<ul><li><b>인수분해:</b> <span class="m">AB=0 ⇔ A=0 또는 B=0</span></li><li><b>제곱근:</b> <span class="m">x²=a ⇔ x=±√a</span> (<span class="m">a≥0</span>)</li><li><b>완전제곱식:</b> 양변을 a로 나눔 → 상수항 이항 → <span class="m">(b/2a)²</span>을 양변에 더함 → <span class="m">(x+p)²=k</span></li></ul>
+<div class="f"><b>근의 공식</b> &nbsp;<span class="m">x = (−b ± √(b²−4ac)) / 2a</span></div>
+<p>중근이 되는 조건: 완전제곱식 <span class="m">A²=0</span> 꼴.</p></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. x²−4x−1=0을 푸시오.</b></p><p>A. a=1, b=−4, c=−1 → x=(4±√20)/2 = <b>2±√5</b></p></div></details></section>
+
+<section class="concept" id="c6" style="--a:#7C3AED;--s:#F1EAFE"><div class="ch"><span class="cn">6</span><h3>판별식과 근·계수의 관계</h3></div>
+<div class="lab" id="L3"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 240 240"></svg><div class="ctl"><label>a <input type="range" name="a" min="-3" max="3" step="0.5" value="1"><b></b></label><label>b <input type="range" name="b" min="-8" max="8" step="1" value="-2"><b></b></label><label>c <input type="range" name="c" min="-8" max="8" step="1" value="-3"><b></b></label></div><div class="ro"></div></div>
+<div class="def"><table><tr><th>D=b²−4ac</th><th>근의 개수</th></tr><tr><td>D&gt;0</td><td>서로 다른 두 근</td></tr><tr><td>D=0</td><td>중근</td></tr><tr><td>D&lt;0</td><td>근이 없다</td></tr></table>
+<div class="f">두 근 α, β: <span class="m">α+β=−b/a</span>, <span class="m">αβ=c/a</span><br>두 근이 α, β인 방정식: <span class="m">a(x−α)(x−β)=0</span> = <span class="m">a(x²−(합)x+(곱))=0</span></div>
+<p class="tip">계수가 유리수이고 한 근이 <span class="m">m+n√k</span>이면 다른 한 근은 <span class="m">m−n√k</span>.</p></div></section>
+
+<section class="concept" style="--a:#7C3AED;--s:#F1EAFE"><div class="ch"><span class="cn"></span><h3>이차방정식의 해와 중근 조건</h3></div><div class="def"><p><span class="m">x=α</span>가 해 ⇔ <span class="m">aα²+bα+c=0</span></p><p>중근 = 완전제곱식 <span class="m">A²=0</span>. 이차항의 계수가 1일 때 <span class="m">(일차항 계수/2)²=상수항</span>.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. x²+6x+k=0이 중근을 가질 때 k는?</b></p><p>A. (6/2)²=<b>9</b></p></div></details></section>
+<section class="concept" style="--a:#7C3AED;--s:#F1EAFE"><div class="ch"><span class="cn"></span><h3>복잡한 이차방정식의 풀이</h3></div><div class="def"><ul><li>괄호 → 전개 후 동류항 정리</li><li>계수가 소수 → 10, 100, …을 곱한다</li><li>계수가 분수 → 분모의 최소공배수를 곱한다</li><li>공통인 식 → 다른 문자로 치환</li></ul></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 0.1x²−0.3x+0.2=0을 푸시오.</b></p><p>A. 양변×10: x²−3x+2=0 → (x−1)(x−2)=0 → <b>x=1 또는 2</b></p></div></details></section>
+<section class="concept" style="--a:#7C3AED;--s:#F1EAFE"><div class="ch"><span class="cn"></span><h3>근과 계수의 관계</h3></div><div class="lab" id="L10"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 240 240"></svg><div class="ctl"><label>근 α <input type="range" name="p" min="-5" max="5" step="1" value="2"><b></b></label><label>근 β <input type="range" name="q" min="-5" max="5" step="1" value="-3"><b></b></label></div><div class="ro"></div></div><div class="def"><p>두 근 α, β: <span class="m">α+β=−b/a</span>, <span class="m">αβ=c/a</span></p><div class="f">두 근이 α, β이고 이차항 계수가 a: <span class="m">a(x−α)(x−β)=0</span></div><p>구한 식은 두 근의 합과 곱으로도 만든다: <span class="m">a(x²−합·x+곱)=0</span></p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 두 근이 2, −3인 이차방정식(이차항 계수 1)은?</b></p><p>A. 합 −1, 곱 −6 → <b>x²+x−6=0</b></p></div></details></section>
+<section class="concept" style="--a:#7C3AED;--s:#F1EAFE"><div class="ch"><span class="cn"></span><h3>이차방정식의 활용</h3></div><div class="def"><ol><li>구하는 것을 x로 놓는다</li><li>방정식을 세운다</li><li>방정식을 푼다</li><li>문제의 조건에 맞는 답을 고른다</li></ol></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 연속하는 두 자연수의 제곱의 합이 61일 때 두 수는?</b></p><p>A. x²+(x+1)²=61 → x²+x−30=0 → x=5, −6. 자연수이므로 <b>5, 6</b></p></div></details></section>
+<div class="cb" id="ch4"><span style="background:#D97706">Ⅳ</span><h2>이차함수</h2></div><p class="cs">그래프의 이동과 꼭짓점</p>
+<section class="concept" id="c7" style="--a:#D97706;--s:#FDF0DF"><div class="ch"><span class="cn">7</span><h3>y=a(x−p)²+q 의 그래프</h3></div>
+<div class="lab" id="L4"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 240 240"></svg><div class="ctl"><label>a <input type="range" name="a" min="-3" max="3" step="0.5" value="1"><b></b></label><label>p <input type="range" name="p" min="-5" max="5" step="1" value="1"><b></b></label><label>q <input type="range" name="q" min="-5" max="5" step="1" value="-2"><b></b></label></div><div class="ro"></div></div>
+<div class="def"><p><span class="m">y=ax²</span>을 x축 방향으로 p, y축 방향으로 q만큼 평행이동 → <span class="m">y=a(x−p)²+q</span></p>
+<table><tr><th></th><th>a&gt;0</th><th>a&lt;0</th></tr><tr><td>모양</td><td>아래로 볼록</td><td>위로 볼록</td></tr><tr><td>꼭짓점</td><td colspan="2">(p, q)</td></tr><tr><td>축</td><td colspan="2">x=p</td></tr><tr><td>최댓/최솟값</td><td>x=p일 때 최솟값 q</td><td>x=p일 때 최댓값 q</td></tr></table>
+<p>대칭이동: x축 → y 대신 −y, y축 → x 대신 −x. |a|가 클수록 폭이 좁다.</p></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. y=2x²을 x축으로 3, y축으로 −1 평행이동한 식은?</b></p><p>A. <b>y=2(x−3)²−1</b>, 꼭짓점 (3, −1)</p></div></details></section>
+
+<section class="concept" id="c8" style="--a:#D97706;--s:#FDF0DF"><div class="ch"><span class="cn">8</span><h3>일반형과 식 구하기</h3></div>
+<div class="def"><ul><li><b>일반형</b> <span class="m">y=ax²+bx+c</span>: y절편 c, x절편은 <span class="m">ax²+bx+c=0</span>의 해</li><li><b>표준형으로:</b> a로 묶고 → <span class="m">(일차항계수/2)²</span>을 더하고 빼고 → 완전제곱식 → 상수항 밖으로</li><li>부호: a는 볼록 방향, <b>b는 좌동우이</b>(축이 y축 왼쪽이면 a,b 같은 부호), c는 y절편</li></ul>
+<table><tr><th>알고 있는 것</th><th>사용할 식</th></tr><tr><td>꼭짓점 + 한 점</td><td>y=a(x−p)²+q</td></tr><tr><td>x축과의 두 교점 + 한 점</td><td>y=a(x−α)(x−β)</td></tr><tr><td>서로 다른 세 점</td><td>y=ax²+bx+c</td></tr></table></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. y=−x²+4x−2의 꼭짓점은?</b></p><p>A. y=−(x−2)²+2 → 꼭짓점 <b>(2, 2)</b>, 최댓값 2</p></div></details></section>
+
+<section class="concept" style="--a:#D97706;--s:#FDF0DF"><div class="ch"><span class="cn"></span><h3>이차함수의 뜻과 y=ax²의 그래프</h3></div><div class="def"><p><span class="m">y=f(x)</span>에서 <span class="m">f(x)</span>가 x에 대한 이차식: <span class="m">y=ax²+bx+c</span> (<span class="m">a≠0</span>)</p><table><tr><th></th><th>a&gt;0</th><th>a&lt;0</th></tr><tr><td>꼭짓점·축</td><td colspan="2">원점, x=0</td></tr><tr><td>폭</td><td colspan="2">|a|가 클수록 좁아진다</td></tr><tr><td>y의 범위</td><td>y≥0</td><td>y≤0</td></tr></table></div></section>
+<section class="concept" style="--a:#D97706;--s:#FDF0DF"><div class="ch"><span class="cn"></span><h3>그래프의 평행이동</h3></div><div class="def"><p>y축으로 q: y 대신 <span class="m">y−q</span> → <span class="m">y=ax²+q</span> &nbsp;|&nbsp; x축으로 p: x 대신 <span class="m">x−p</span> → <span class="m">y=a(x−p)²</span></p><table><tr><th>식</th><th>꼭짓점</th><th>축</th></tr><tr><td>y=ax²+q</td><td>(0, q)</td><td>x=0</td></tr><tr><td>y=a(x−p)²</td><td>(p, 0)</td><td>x=p</td></tr><tr><td>y=a(x−p)²+q</td><td>(p, q)</td><td>x=p</td></tr></table></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. y=−x²+3을 x축으로 −2 평행이동한 식은?</b></p><p>A. x 대신 x+2: <b>y=−(x+2)²+3</b></p></div></details></section>
+<section class="concept" style="--a:#D97706;--s:#FDF0DF"><div class="ch"><span class="cn"></span><h3>그래프의 대칭이동</h3></div><div class="lab" id="L11"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 240 240"></svg><div class="ctl"><label>a <input type="range" name="a" min="-3" max="3" step="0.5" value="1"><b></b></label><label>p <input type="range" name="p" min="-4" max="4" step="1" value="1"><b></b></label><label>q <input type="range" name="q" min="-4" max="4" step="1" value="-2"><b></b></label><label>0원래 1x축 2y축 <input type="range" name="m" min="0" max="2" step="1" value="1"><b></b></label></div><div class="ro"></div></div><div class="def"><ul><li><b>x축 대칭:</b> y 대신 −y → <span class="m">y=−a(x−p)²−q</span></li><li><b>y축 대칭:</b> x 대신 −x → <span class="m">y=a(x+p)²+q</span></li></ul></div></section>
+<section class="concept" style="--a:#D97706;--s:#FDF0DF"><div class="ch"><span class="cn"></span><h3>계수의 부호와 식 구하기</h3></div><div class="def"><ul><li><span class="m">y=a(x−p)²+q</span>: a는 볼록 방향, p는 꼭짓점의 x좌표 위치, q는 꼭짓점의 y좌표 위치</li><li><span class="m">y=ax²+bx+c</span>: a는 볼록 방향, b는 <b>좌동우이</b>(축이 y축 왼쪽이면 a,b 같은 부호), c는 y절편</li></ul><table><tr><th>알고 있는 것</th><th>사용할 식</th></tr><tr><td>꼭짓점+한 점</td><td>a(x−p)²+q</td></tr><tr><td>축+두 점</td><td>p 대입, 연립해 a, q</td></tr><tr><td>x절편 두 개+한 점</td><td>a(x−α)(x−β)</td></tr></table></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 꼭짓점 (1, 2), 점 (0, 3)을 지나는 이차함수는?</b></p><p>A. y=a(x−1)²+2에 (0,3): 3=a+2 → a=1 → <b>y=(x−1)²+2</b></p></div></details></section>
+<section class="concept" style="--a:#D97706;--s:#FDF0DF"><div class="ch"><span class="cn"></span><h3>이차함수의 활용</h3></div><div class="def"><p>x, y를 정하고 → 함수식을 만들고 → 표준형으로 고쳐 최댓값·최솟값을 구한 뒤 → 조건에 맞는지 확인한다. <span class="m">a&gt;0</span>이면 최솟값, <span class="m">a&lt;0</span>이면 최댓값(꼭짓점의 y좌표).</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 합이 10인 두 수의 곱의 최댓값은?</b></p><p>A. 두 수 x, 10−x: y=x(10−x)=−(x−5)²+25 → <b>최댓값 25</b></p></div></details></section>
+<div class="cb" id="ch5"><span style="background:#DB2777">Ⅴ</span><h2>삼각비</h2></div><p class="cs">직각삼각형의 변의 길이의 비</p>
+<section class="concept" id="c9" style="--a:#DB2777;--s:#FCE8F1"><div class="ch"><span class="cn">9</span><h3>삼각비의 뜻</h3></div>
+<div class="lab" id="L5"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 240 170"></svg><div class="ctl"><label>∠A <input type="range" name="t" min="5" max="85" step="1" value="35"><b></b></label></div><div class="ro"></div></div>
+<div class="def"><div class="f"><span class="m">sin A = 높이/빗변</span> &nbsp; <span class="m">cos A = 밑변/빗변</span> &nbsp; <span class="m">tan A = 높이/밑변</span></div>
+<p>크기가 달라도 닮음이면 삼각비는 같다. 빗변 c와 ∠A를 알면 높이 a=c·sinA, 밑변 b=c·cosA.</p></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. ∠A=30°, 빗변이 10일 때 높이는?</b></p><p>A. 10·sin30° = 10·1/2 = <b>5</b></p></div></details></section>
+
+<section class="concept" id="c10" style="--a:#DB2777;--s:#FCE8F1"><div class="ch"><span class="cn">10</span><h3>특수각의 삼각비와 삼각형의 넓이</h3></div>
+<div class="def"><table><tr><th></th><th>30°</th><th>45°</th><th>60°</th></tr><tr><td>sin</td><td>1/2</td><td>√2/2</td><td>√3/2</td></tr><tr><td>cos</td><td>√3/2</td><td>√2/2</td><td>1/2</td></tr><tr><td>tan</td><td>√3/3</td><td>1</td><td>√3</td></tr></table>
+<p>0°≤A≤90°에서 sin은 0→1 증가, cos은 1→0 감소, tan은 0에서 증가(90°는 정의 불가).</p>
+<div class="f">삼각형의 넓이 <span class="m">S=½·bc·sinA</span> (끼인각 A가 둔각이면 sin(180°−A))<br>평행사변형 <span class="m">S=ab·sin x</span>, 사각형 <span class="m">S=½·ab·sin x</span> (a,b는 대각선)</div></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 두 변 6, 8, 끼인각 30°인 삼각형의 넓이는?</b></p><p>A. ½·6·8·sin30° = <b>12</b></p></div></details></section>
+
+<section class="concept" style="--a:#DB2777;--s:#FCE8F1"><div class="ch"><span class="cn"></span><h3>직각삼각형의 변의 길이</h3></div><div class="def"><table><tr><th>알고 있는 것</th><th>높이 a</th><th>밑변 b</th><th>빗변 c</th></tr><tr><td>∠A, 빗변 c</td><td>c·sinA</td><td>c·cosA</td><td>—</td></tr><tr><td>∠A, 높이 a</td><td>—</td><td>a/tanA</td><td>a/sinA</td></tr><tr><td>∠A, 밑변 b</td><td>b·tanA</td><td>—</td><td>b/cosA</td></tr></table></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. ∠A=60°, 밑변 4일 때 높이는?</b></p><p>A. 4·tan60°=<b>4√3</b></p></div></details></section>
+<section class="concept" style="--a:#DB2777;--s:#FCE8F1"><div class="ch"><span class="cn"></span><h3>일반 삼각형의 변의 길이와 높이</h3></div><div class="def"><p>수선을 그어 직각삼각형 두 개로 나눈 뒤 삼각비와 피타고라스 정리를 쓴다. 변의 길이를 구할 수 있는 조건은 삼각형의 합동 조건과 같다(두 변과 끼인각 / 한 변과 양 끝각).</p><ul><li>예각삼각형: 꼭짓점에서 대변에 수선</li><li>둔각삼각형: 대변의 연장선에 수선, 평각 180°에서 각을 구한다</li></ul></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. △ABC에서 ∠B=45°, AB=6√2, BC=10일 때 AC는?</b></p><p>A. AH=BH=6, CH=4 → AC=√(36+16)=<b>2√13</b></p></div></details></section>
+<section class="concept" style="--a:#DB2777;--s:#FCE8F1"><div class="ch"><span class="cn"></span><h3>삼각형의 넓이</h3></div><div class="lab" id="L12"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 300 180"></svg><div class="ctl"><label>변 b <input type="range" name="b" min="1" max="8" step="1" value="6"><b></b></label><label>변 c <input type="range" name="c" min="1" max="8" step="1" value="8"><b></b></label><label>∠A <input type="range" name="A" min="10" max="170" step="1" value="60"><b></b></label></div><div class="ro"></div></div><div class="def"><div class="f"><span class="m">S=½bc·sinA</span> (끼인각 A가 둔각이면 <span class="m">sin(180°−A)</span>)</div></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 두 변이 6, 8이고 끼인각이 150°인 삼각형의 넓이는?</b></p><p>A. ½·6·8·sin(180°−150°)=½·48·½=<b>12</b></p></div></details></section>
+<section class="concept" style="--a:#DB2777;--s:#FCE8F1"><div class="ch"><span class="cn"></span><h3>사각형의 넓이</h3></div><div class="def"><ul><li>평행사변형(두 변 a, b, 끼인각 x): <span class="m">S=ab·sin x</span></li><li>사각형(두 대각선 a, b, 교각 x): <span class="m">S=½ab·sin x</span></li></ul><p>x가 둔각이면 <span class="m">sin(180°−x)</span>를 쓴다.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 두 대각선이 4, 6이고 교각이 30°인 사각형의 넓이는?</b></p><p>A. ½·4·6·sin30°=<b>6</b></p></div></details></section>
+<div class="cb" id="ch6"><span style="background:#0D9488">Ⅵ</span><h2>원의 성질</h2></div><p class="cs">현, 접선, 원주각</p>
+<section class="concept" id="c11" style="--a:#0D9488;--s:#E3F5F3"><div class="ch"><span class="cn">11</span><h3>원주각과 중심각</h3></div>
+<div class="lab" id="L6"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 240 240"></svg><div class="ctl"><label>점 P <input type="range" name="t" min="30" max="150" step="1" value="90"><b></b></label></div><div class="ro"></div></div>
+<div class="def"><div class="f">원주각 = ½ × 중심각 &nbsp;/&nbsp; 한 호에 대한 원주각은 모두 같다 &nbsp;/&nbsp; 지름에 대한 원주각은 90°</div>
+<ul><li>같은 크기의 원주각 ⇔ 같은 길이의 호. 호의 길이는 원주각·중심각에 비례(현의 길이는 비례하지 않음)</li><li>네 점이 한 원 위: 한 변에 대해 같은 쪽의 두 각이 같다</li></ul></div></section>
+
+<section class="concept" id="c12" style="--a:#0D9488;--s:#E3F5F3"><div class="ch"><span class="cn">12</span><h3>현·접선·내접사각형</h3></div>
+<div class="def"><ul><li>중심에서 현에 내린 수선은 현을 수직이등분 / 중심에서 같은 거리의 현은 길이가 같다</li><li>접선은 접점을 지나는 반지름에 수직, 원 밖 한 점에서 그은 두 접선의 길이는 같다</li><li>삼각형의 내접원: 넓이 <span class="m">½r(a+b+c)</span> / 외접사각형: 대변의 합이 같다</li><li>내접사각형: 대각의 합 180°, 한 외각 = 내대각</li><li>접선과 현이 이루는 각 = 그 각 안의 호에 대한 원주각</li></ul></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 원에 내접하는 사각형 ABCD에서 ∠A=70°이면 ∠C는?</b></p><p>A. 대각의 합이 180°이므로 <b>110°</b></p></div></details></section>
+
+<section class="concept" style="--a:#0D9488;--s:#E3F5F3"><div class="ch"><span class="cn"></span><h3>현의 수직이등분선과 현의 길이</h3></div><div class="def"><ul><li>중심에서 현에 내린 수선은 현을 수직이등분한다.</li><li>한 원에서 중심으로부터 같은 거리에 있는 현의 길이는 같다(역도 성립).</li></ul></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 반지름 10인 원에서 중심과 현의 거리가 6일 때 현의 길이는?</b></p><p>A. 반현=√(10²−6²)=8 → 현=<b>16</b></p></div></details></section>
+<section class="concept" style="--a:#0D9488;--s:#E3F5F3"><div class="ch"><span class="cn"></span><h3>원의 접선과 접선의 길이</h3></div><div class="def"><ul><li>접선은 접점을 지나는 반지름에 수직이다.</li><li>원 밖의 한 점에서 그은 두 접선의 길이는 같다(<span class="m">PA=PB</span>).</li></ul></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 반지름 3, PO=5일 때 접선의 길이 PA는?</b></p><p>A. PA=√(5²−3²)=<b>4</b></p></div></details></section>
+<section class="concept" style="--a:#0D9488;--s:#E3F5F3"><div class="ch"><span class="cn"></span><h3>삼각형의 내접원과 외접사각형</h3></div><div class="def"><ul><li>삼각형의 둘레의 길이 <span class="m">=a+b+c=2(x+y+z)</span> (x,y,z는 꼭짓점에서 접점까지)</li><li>넓이 <span class="m">S=½r(a+b+c)</span></li><li>원의 외접사각형은 두 쌍의 대변의 길이의 합이 같다(역도 성립).</li></ul></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 둘레 24, 내접원의 반지름 2인 삼각형의 넓이는?</b></p><p>A. ½·2·24=<b>24</b></p></div></details></section>
+<section class="concept" style="--a:#0D9488;--s:#E3F5F3"><div class="ch"><span class="cn"></span><h3>원주각의 크기와 호의 길이</h3></div><div class="def"><p>한 원(또는 합동인 원)에서 크기가 같은 원주각에 대한 호의 길이는 같고, 호의 길이는 원주각·중심각의 크기에 비례한다. 현의 길이는 비례하지 않는다.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 호 AB에 대한 중심각이 100°일 때 원주각은?</b></p><p>A. <b>50°</b></p></div></details></section>
+<section class="concept" style="--a:#0D9488;--s:#E3F5F3"><div class="ch"><span class="cn"></span><h3>원에 내접하는 사각형</h3></div><div class="lab" id="L13"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 240 240"></svg><div class="ctl"><label>점 B <input type="range" name="b" min="70" max="190" step="1" value="120"><b></b></label><label>점 D <input type="range" name="d" min="230" max="350" step="1" value="290"><b></b></label></div><div class="ro"></div></div><div class="def"><div class="f">한 쌍의 대각의 합 = 180° &nbsp; / &nbsp; 한 외각 = 내대각</div><p>네 점 A, B, C, D가 한 원 위: C, D가 AB에 대해 같은 쪽이고 ∠ACB=∠ADB. 정사각형, 직사각형, 등변사다리꼴은 항상 원에 내접한다.</p></div></section>
+<section class="concept" style="--a:#0D9488;--s:#E3F5F3"><div class="ch"><span class="cn"></span><h3>접선과 현이 이루는 각</h3></div><div class="def"><p>접선과 접점을 지나는 현이 이루는 각의 크기는 그 각 안에 있는 호에 대한 원주각의 크기와 같다. 두 원이 접하면 접점을 지나는 두 직선에서 평행한 현, 닮음인 삼각형(<span class="m">△TAB∽△TCD</span>)이 생긴다.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 접선과 현 AB가 이루는 각이 40°일 때, 호 AB 위의 원주각은?</b></p><p>A. <b>40°</b></p></div></details></section>
+<div class="cb" id="ch7"><span style="background:#4F46E5">Ⅶ</span><h2>통계</h2></div><p class="cs">자료를 대표하고 흩어진 정도 읽기</p>
+<section class="concept" id="c13" style="--a:#4F46E5;--s:#EEEDFC"><div class="ch"><span class="cn">13</span><h3>대푯값: 평균·중앙값·최빈값</h3></div>
+<div class="lab" id="L7"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 300 90"></svg><div class="ctl"><label>마지막 값 <input type="range" name="x" min="7" max="40" step="1" value="8"><b></b></label></div><div class="ro"></div></div>
+<div class="def"><ul><li><b>평균</b> = 변량의 총합 ÷ 변량의 개수. 극단값에 끌려간다.</li><li><b>중앙값:</b> 크기순 나열 후 가운데 값(짝수 개면 가운데 두 값의 평균). 극단값에 강하다.</li><li><b>최빈값:</b> 가장 많이 나타나는 값(여러 개일 수 있고, 숫자가 아닌 자료에도 사용)</li></ul></div></section>
+
+<section class="concept" id="c14" style="--a:#4F46E5;--s:#EEEDFC"><div class="ch"><span class="cn">14</span><h3>산포도·상자그림·산점도</h3></div>
+<div class="def"><div class="f">편차 = 변량 − 평균 (편차의 합은 0)<br>분산 = (편차)²의 평균 &nbsp; 표준편차 = √분산</div>
+<p>구하는 순서: 평균 → 편차 → 분산 → 표준편차. 표준편차가 클수록 자료가 넓게 흩어져 있다.</p>
+<ul><li><b>사분위수:</b> 자료를 4등분하는 세 값(Q₁, Q₂=중앙값, Q₃). 상자그림은 최솟값·Q₁·Q₂·Q₃·최댓값으로 그린다.</li><li><b>산점도:</b> (x, y)를 점으로 나타낸 그래프 → 양의 상관관계, 음의 상관관계, 상관관계 없음</li></ul></div>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 변량 2, 4, 6의 분산은?</b></p><p>A. 평균 4, 편차 −2, 0, 2 → (4+0+4)/3 = <b>8/3</b></p></div></details></section>
+<section class="concept" style="--a:#4F46E5;--s:#EEEDFC"><div class="ch"><span class="cn"></span><h3>산포도: 분산과 표준편차</h3></div><div class="lab" id="L14"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 300 80"></svg><div class="ctl"><label>흩어진 정도 <input type="range" name="s" min="1" max="20" step="1" value="6"><b></b></label></div><div class="ro"></div></div><div class="def"><p>편차 = 변량 − 평균(편차의 합은 0). 분산 = (편차)²의 평균, 표준편차 = <span class="m">√분산</span>.</p><p>구하는 순서: 평균 → 편차 → 분산 → 표준편차. 표준편차가 클수록 자료가 넓게 흩어져 있다.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 2, 4, 6의 표준편차는?</b></p><p>A. 분산 8/3 → 표준편차 <b>√(8/3)</b></p></div></details></section>
+<section class="concept" style="--a:#4F46E5;--s:#EEEDFC"><div class="ch"><span class="cn"></span><h3>사분위수와 상자그림</h3></div><div class="lab" id="L15"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 300 116"></svg><div class="ctl"><label>① 최솟값~Q₁ <input type="range" name="w1" min="2" max="10" step="1" value="2"><b></b></label><label>② Q₁~Q₂ <input type="range" name="w2" min="2" max="10" step="1" value="3"><b></b></label><label>③ Q₂~Q₃ <input type="range" name="w3" min="2" max="10" step="1" value="3"><b></b></label><label>④ Q₃~최댓값 <input type="range" name="w4" min="2" max="10" step="1" value="8"><b></b></label></div><div class="ro"></div></div><div class="def"><p>자료를 크기순으로 나열해 중앙값(Q₂)을 구하고, 그 아래쪽의 중앙값이 Q₁, 위쪽의 중앙값이 Q₃이다. 상자그림은 최솟값, Q₁, Q₂, Q₃, 최댓값으로 그리며 극단값에 영향이 적다. 사분위수가 자료를 4등분하므로 <b>최솟값~Q₁, Q₁~Q₂, Q₂~Q₃, Q₃~최댓값</b> 네 구간에는 각각 자료의 25%가 들어 있다(구간의 길이는 서로 달라도 된다).</p></div></section>
+<section class="concept" style="--a:#4F46E5;--s:#EEEDFC"><div class="ch"><span class="cn"></span><h3>산점도와 상관관계</h3></div><div class="lab" id="L16"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 280 200"></svg><div class="ctl"><label>경향 <input type="range" name="k" min="-1" max="1" step="0.25" value="0.75"><b></b></label></div><div class="ro"></div></div><div class="def"><ul><li><b>양의 상관관계:</b> x가 커질 때 y도 대체로 커진다</li><li><b>음의 상관관계:</b> x가 커질 때 y는 대체로 작아진다</li><li>관계가 분명하지 않으면 상관관계가 없다</li></ul></div></section>
+</main></div>
+
+<script>
+const $=s=>document.querySelector(s),f=x=>(Math.round(x*100)/100).toString().replace('-','−');
+const am=(V,P,Q,r,c,n)=>{n=n||1;const a=Math.atan2(P[1]-V[1],P[0]-V[0]),b=Math.atan2(Q[1]-V[1],Q[0]-V[0]);let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<=-Math.PI)d+=2*Math.PI;let s='';for(let i=0;i<n;i++){const R=r+i*4;s+=`<path d="M${V[0]+R*Math.cos(a)} ${V[1]+R*Math.sin(a)} A${R} ${R} 0 0 ${d>0?1:0} ${V[0]+R*Math.cos(b)} ${V[1]+R*Math.sin(b)}" fill="none" stroke="${c}" stroke-width="2"/>`}return s},
+tk=(P,Q,n,c)=>{const dx=Q[0]-P[0],dy=Q[1]-P[1],l=Math.hypot(dx,dy);if(l<1)return'';const ux=dx/l,uy=dy/l;let s='';for(let i=0;i<n;i++){const o=(i-(n-1)/2)*4,cx=(P[0]+Q[0])/2+ux*o,cy=(P[1]+Q[1])/2+uy*o;s+=`<line x1="${cx-uy*5}" y1="${cy+ux*5}" x2="${cx+uy*5}" y2="${cy-ux*5}" stroke="${c}" stroke-width="2"/>`}return s},
+ra=(V,P,Q,c)=>{const a=[P[0]-V[0],P[1]-V[1]],b=[Q[0]-V[0],Q[1]-V[1]],la=Math.hypot(...a),lb=Math.hypot(...b);if(la<1||lb<1)return'';const z=Math.min(9,.4*la,.4*lb),u=[a[0]/la*z,a[1]/la*z],v=[b[0]/lb*z,b[1]/lb*z];return`<path d="M${V[0]+u[0]} ${V[1]+u[1]} L${V[0]+u[0]+v[0]} ${V[1]+u[1]+v[1]} L${V[0]+v[0]} ${V[1]+v[1]}" fill="none" stroke="${c||'#16233B'}" stroke-width="1.6"/>`},
+an=(u,v,w)=>{const a=[v[0]-u[0],v[1]-u[1]],b=[w[0]-u[0],w[1]-u[1]];return Math.acos((a[0]*b[0]+a[1]*b[1])/Math.hypot(...a)/Math.hypot(...b))*180/Math.PI};
+function fit(U,W,H,m){const xs=U.map(p=>p[0]),ys=U.map(p=>p[1]),x0=Math.min(...xs),y0=Math.min(...ys),bw=Math.max(Math.max(...xs)-x0,.01),bh=Math.max(Math.max(...ys)-y0,.01),k=Math.min(32,(W-2*m)/bw,(H-2*m)/bh),ox=(W-bw*k)/2-x0*k,oy=(H-bh*k)/2-y0*k;return p=>[ox+p[0]*k,oy+p[1]*k]}
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function rad(s,mk){let o='',i=0;while(i<s.length){const c=s[i];if(c!=='√'){o+=c;i++;continue}let j=i+1,inner;if(s[j]==='('){let d=0,k=j;for(;k<s.length;k++){if(s[k]==='(')d++;else if(s[k]===')'){d--;if(!d)break}}if(k<s.length){inner=s.slice(j+1,k);j=k+1}}if(inner===undefined){const m=/^(\d+(?:\.\d+)?|[A-Za-z]|[가-힣]+)/.exec(s.slice(j));if(m){inner=m[1];j+=m[1].length}}if(inner===undefined){o+=c;i++;continue}o+=mk(rad(inner,mk));i=j}return o}
+function mkH(i){return'<span class="rt"><span class="rs">√</span><span class="rr">'+i+'</span></span>'}
+function fx(root){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.nodeValue.includes('√')&&!n.parentElement.closest('.rt,script,style,svg')?1:2}),L=[];while(w.nextNode())L.push(w.currentNode);L.forEach(n=>{const sp=document.createElement('span');sp.innerHTML=rad(esc(n.nodeValue),mkH);n.replaceWith(...sp.childNodes)})}
+function fxs(svg){svg.querySelectorAll('text').forEach(t=>{const q=t.textContent;if(!q.includes('√'))return;const fs=+t.getAttribute('font-size')||11,x=+t.getAttribute('x'),y=+t.getAttribute('y'),w=q.length*fs*.7+30,f=document.createElementNS('http://www.w3.org/2000/svg','foreignObject');f.setAttribute('x',x-w/2);f.setAttribute('y',y-fs*1.14);f.setAttribute('width',w);f.setAttribute('height',fs*1.9);f.style.overflow='visible';const d=document.createElement('div');d.style.cssText='display:flex;justify-content:center;white-space:nowrap;font:'+fs+'px/1.25 system-ui,"Noto Sans KR",sans-serif;padding-top:'+fs*.15+'px;color:'+(t.getAttribute('fill')||'#16233B');d.innerHTML=rad(esc(q),mkH);f.appendChild(d);t.replaceWith(f)})}
+const N='http://www.w3.org/2000/svg',V=Math.sqrt,PI=Math.PI,rc=(x,y,w,h,c,k)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="${k||'#fff'}" stroke-width="1.5"/>`,ci=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+function lab(id,fn){const r=$('#'+id),sv=r.querySelector('svg'),ro=r.querySelector('.ro'),ins=[...r.querySelectorAll('input')];
+ const up=()=>{ins.forEach(i=>i.nextElementSibling.textContent=i.value);const g=n=>+r.querySelector('[name='+n+']').value;const o=fn(g);sv.innerHTML=o[0];if(o[2])sv.setAttribute('viewBox',o[2]);ro.innerHTML=o[1];fx(ro);fxs(sv)};
+ ins.forEach(i=>i.addEventListener('input',up));up()}
+const grid='<path d="M120 0V240M0 120H240" stroke="#B8C2CF"/>';
+const ln=(a,b,c,d,s,w,x='')=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${s}" stroke-width="${w||1.5}" ${x}/>`;
+const tx=(x,y,t,c,s)=>`<text x="${x}" y="${y}" font-size="${s||11}" fill="${c||'#16233B'}" text-anchor="middle">${t}</text>`;
+function para(a,p,q,col){let d='';for(let x=-6;x<=6.01;x+=.2){const y=a*(x-p)*(x-p)+q;if(Math.abs(y)<=7)d+=(d?'L':'M')+(120+x*18).toFixed(1)+' '+(120-y*18).toFixed(1)}return `<path d="${d}" fill="none" stroke="${col}" stroke-width="2.5"/>`}
+// 1 제곱근
+lab('L1',g=>{const a=g('a'),r=Math.sqrt(a),X=x=>150+x*25;let s=ln(10,35,290,35,'#B8C2CF');for(let i=-5;i<=5;i++)s+=ln(X(i),31,X(i),39,'#B8C2CF')+tx(X(i),55,i,'#6B7A90',9);
+ s+=`<circle cx="${X(r)}" cy="35" r="6" fill="#2563EB"/><circle cx="${X(-r)}" cy="35" r="6" fill="#DB2777"/>`;
+ s+=rc(10,60,r*14,r*14,'#EAF1FE','#2563EB')+tx(10+r*7,60+r*7+4,'넓이 '+a,'#16233B',11)+tx(18+r*14+30,70,'한 변 √'+a,'#2563EB',10);return[s,`<b>${a}</b>의 제곱근 = ±√${a} = ±${f(r)} · ${Number.isInteger(r)?'딱 떨어짐(유리수)':'근호를 못 없앰(무리수)'}`,'0 0 300 150']});
+// 2 (a+b)^2
+lab('L2',g=>{const a=g('a'),b=g('b'),k=Math.min(28,184/(a+b)),w=(u,v,c,t)=>`<rect x="${u*k+8}" y="${v*k+8}" width="${(u?0:0)+t[0]*k}" height="${t[1]*k}" fill="${c}" stroke="#fff" stroke-width="2"/>`+tx(8+u*k+t[0]*k/2,8+v*k+t[1]*k/2+4,t[2],'#fff',12);
+ return[w(0,0,'#059669',[a,a,'a²'])+w(a,0,'#34D399',[b,a,'ab'])+w(0,a,'#34D399',[a,b,'ab'])+w(a,a,'#0D9488',[b,b,'b²']),`(${a}+${b})² = ${a*a} + 2·${a*b} + ${b*b} = <b>${(a+b)**2}</b>`]});
+// 3 판별식
+lab('L3',g=>{const a=g('a')||.5,b=g('b'),c=g('c'),D=b*b-4*a*c;let vx=-b/(2*a),s=grid+ln(120+vx*18,0,120+vx*18,240,'#B8C2CF',1,'stroke-dasharray="4"')+para(a,vx,c-b*b/(4*a),'#7C3AED')+ci(120+vx*18,120-(c-b*b/(4*a))*18,4,'#D97706')+ci(120,120-c*18,4,'#059669'),m;
+ if(D>=0){const r=[(-b-Math.sqrt(D))/(2*a),(-b+Math.sqrt(D))/(2*a)];r.forEach(x=>s+=`<circle cx="${120+x*18}" cy="120" r="5" fill="#DB2777"/>`);m=D>0?`서로 다른 두 근 ${f(r[0])}, ${f(r[1])}`:`중근 x=${f(r[0])}`}else m='실근 없음';
+ return[s,`D = ${b}²−4·${f(a)}·${c} = <b>${f(D)}</b> → ${m} · 축 x=${f(vx)}, y절편 ${c}`]});
+// 4 이차함수
+lab('L4',g=>{const a=g('a')||.5,p=g('p'),q=g('q');let s=grid+ln(120+p*18,0,120+p*18,240,'#D97706',1,'stroke-dasharray="4"')+para(a,p,q,'#D97706')+`<circle cx="${120+p*18}" cy="${120-q*18}" r="5" fill="#DB2777"/>`;
+ return[s,`y = ${f(a)}(x${p<0?'+'+-p:p>0?'−'+p:''})²${q<0?'−'+-q:q>0?'+'+q:''} · 꼭짓점 (${p}, ${q}) · ${a>0?'최솟값':'최댓값'} ${q}`]});
+// 5 삼각비
+lab('L5',g=>{const t=g('t'),r=t*Math.PI/180,L=135,x=20+L*Math.cos(r),y=150-L*Math.sin(r);
+ return[`<polygon points="20,150 ${x},150 ${x},${y}" fill="#FCE8F1" stroke="#DB2777" stroke-width="2"/><rect x="${x-9}" y="141" width="9" height="9" fill="none" stroke="#DB2777"/>`+tx(32,144,'A','#DB2777',12)+tx((20+x)/2,166,'밑변','#6B7A90',10)+tx(x+16,(150+y)/2,'높이','#6B7A90',10),`sin = <b>${f(Math.sin(r)).slice(0,5)}</b> · cos = <b>${f(Math.cos(r)).slice(0,5)}</b> · tan = <b>${f(Math.tan(r)).slice(0,5)}</b>`]});
+// 6 원주각
+lab('L6',g=>{const t=g('t')*PI/180,C=120,R=90,O=[C,C],pt=d=>[C+R*Math.cos(d*PI/180),C+R*Math.sin(d*PI/180)],A=pt(210),B=pt(330),P=[C+R*Math.cos(t),C+R*Math.sin(t)],Q=pt(55),pl=(a,b,c,w,x)=>ln(a[0],a[1],b[0],b[1],c,w,x||''),k='#DB2777';
+ return[`<circle cx="${C}" cy="${C}" r="${R}" fill="none" stroke="#0D9488" stroke-width="2"/>`+pl(A,Q,'#9CA3AF',1.2,'stroke-dasharray="4"')+pl(B,Q,'#9CA3AF',1.2,'stroke-dasharray="4"')+pl(A,P,k,2)+pl(B,P,k,2)+pl(A,O,'#4F46E5',2)+pl(B,O,'#4F46E5',2)+tk(O,A,1,'#4F46E5')+tk(O,B,1,'#4F46E5')+am(P,A,B,26,k)+am(Q,A,B,26,k)+am(O,A,B,18,'#4F46E5',2)+ci(Q[0],Q[1],3.5,'#9CA3AF')+tx(A[0]-8,A[1]-6,'A')+tx(B[0]+8,B[1]-6,'B')+tx(P[0],P[1]+16,'P',k)+tx(Q[0]+12,Q[1]+4,'Q','#6B7A90')+tx(C,C+16,'O'),`∠APB = ∠AQB = <b>${Math.round(an(P,A,B))}°</b> (같은 호의 원주각 → 같은 표시) · ∠AOB = <b>${Math.round(an(O,A,B))}°</b> = 2×원주각(두 줄) · OA=OB(같은 눈금)`]});
+// 7 대푯값
+lab('L7',g=>{const x=g('x'),d=[4,5,6,7,x],m=d.reduce((a,b)=>a+b)/5,med=6,sd=Math.sqrt(d.reduce((a,b)=>a+(b-m)**2,0)/5),X=v=>15+v*7;let s=ln(10,55,290,55,'#B8C2CF');
+ d.forEach(v=>s+=`<circle cx="${X(v)}" cy="45" r="6" fill="#4F46E5"/>`);
+ s+=`<polygon points="${X(m)-6},68 ${X(m)+6},68 ${X(m)},58" fill="#DB2777"/>`+tx(X(m),82,'평균','#DB2777',10)+ln(X(med),30,X(med),58,'#059669',2)+tx(X(med),24,'중앙값','#059669',10);
+ return[s,`자료 4, 5, 6, 7, ${x} · 평균 <b>${f(m)}</b> · 중앙값 <b>${med}</b> · 표준편차 <b>${f(sd)}</b>`]});
+const sg=n=>n<0?'−'+-n:'+'+n,ang=(u,v,w)=>{const a=[v[0]-u[0],v[1]-u[1]],b=[w[0]-u[0],w[1]-u[1]];return Math.acos((a[0]*b[0]+a[1]*b[1])/Math.hypot(...a)/Math.hypot(...b))*180/Math.PI},poly=(P,c)=>`<polygon points="${P.map(q=>q.join(',')).join(' ')}" fill="${c}" fill-opacity=".25" stroke="${c}" stroke-width="2"/>`;
+lab('L8',g=>{const a=g('a'),b=g('b'),h=Math.hypot(a,b),k=40,X=x=>20+x*k,y0=160;
+ return[ln(10,y0,290,y0,'#B8C2CF')+[0,1,2,3,4,5,6].map(i=>tx(X(i),y0+16,i,'#6B7A90',9)).join('')+`<polygon points="${X(0)},${y0} ${X(a)},${y0} ${X(a)},${y0-b*k}" fill="#EAF1FE" stroke="#2563EB" stroke-width="2"/><path d="M${X(a)} ${y0-b*k} A${h*k} ${h*k} 0 0 1 ${X(h)} ${y0}" fill="none" stroke="#DB2777" stroke-dasharray="4"/><circle cx="${X(h)}" cy="${y0}" r="5" fill="#DB2777"/>`,`빗변 = √(${a}²+${b}²) = <b>√${a*a+b*b}</b> ≈ ${f(h)} → 수직선 위의 점 P`]});
+lab('L9',g=>{const a=g('a'),b=g('b'),u=20,R=(x,y,w,h,c,t)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="#fff" stroke-width="2"/>`+tx(x+w/2,y+h/2+4,t,'#fff',12);
+ return[R(6,6,88,88,'#059669','x²')+R(94,6,a*u,88,'#34D399','ax')+R(6,94,88,b*u,'#34D399','bx')+R(94,94,a*u,b*u,'#0D9488','ab'),`x²+${a+b}x+${a*b} = <b>(x+${a})(x+${b})</b> &nbsp;(x=4일 때 타일)`]});
+lab('L10',g=>{const A=g('p'),B=g('q'),S=A+B,Pr=A*B,m=S/2,q=-(((A-B)/2)**2);let s=grid+para(1,m,q,'#7C3AED');[A,B].forEach(x=>s+=`<circle cx="${120+x*18}" cy="120" r="5" fill="#DB2777"/>`);
+ return[s,`α+β = <b>${S}</b>, αβ = <b>${Pr}</b> → x²${S?(Math.abs(S)==1?(S>0?'−':'+'):sg(-S))+'x':''}${Pr?sg(Pr):''} = 0`]});
+lab('L11',g=>{const a=g('a')||.5,p=g('p'),q=g('q'),m=g('m');let s=grid+para(a,p,q,'#B8C2CF').replace('fill="none"','fill="none" stroke-dasharray="5 4"'),t='원래 그래프(점선)';
+ if(m==1){s+=para(-a,p,-q,'#D97706');t=`x축 대칭: 꼭짓점 (${p}, ${-q}), 볼록 방향 반대`}if(m==2){s+=para(a,-p,q,'#D97706');t=`y축 대칭: 꼭짓점 (${-p}, ${q})`}
+ return[s,t+' · 원래 꼭짓점 ('+p+', '+q+')']});
+lab('L12',g=>{const b=g('b'),c=g('c'),A=g('A'),r=A*Math.PI/180,k=14,P=[[120,160],[120+c*k,160],[120+b*k*Math.cos(r),160-b*k*Math.sin(r)]];
+ return[poly(P,'#DB2777')+tx(P[0][0]-8,P[0][1]+14,'A')+tx(P[1][0]+8,170,'B')+tx(P[2][0],P[2][1]-6,'C'),`S = ½·${b}·${c}·sin${A}° = <b>${f(b*c*Math.sin(r)/2)}</b>${A>90?' (둔각: sin(180°−A)와 같은 값)':''}`]});
+lab('L13',g=>{const C=120,R=90,pt=d=>[C+R*Math.cos(d*Math.PI/180),C+R*Math.sin(d*Math.PI/180)],A=pt(30),B=pt(g('b')),Cc=pt(210),D=pt(g('d'));
+ return[`<circle cx="${C}" cy="${C}" r="${R}" fill="none" stroke="#0D9488" stroke-width="2"/>`+poly([A,B,Cc,D],'#0D9488')+tx(A[0]+10,A[1]-4,'A')+tx(B[0],B[1]+14,'B')+tx(Cc[0]-10,Cc[1]+4,'C')+tx(D[0],D[1]-8,'D'),`∠A+∠C = <b>${Math.round(ang(A,D,B)+ang(Cc,B,D))}°</b> · ∠B+∠D = <b>${Math.round(ang(B,A,Cc)+ang(D,Cc,A))}°</b> → 대각의 합은 항상 180°`]});
+lab('L14',g=>{const s=g('s'),d=[-2,-1,0,1,2].map(i=>50+i*s),X=v=>10+v*2.8;
+ return[ln(10,45,290,45,'#B8C2CF')+d.map(v=>`<circle cx="${X(v)}" cy="45" r="6" fill="#4F46E5"/>`).join('')+ln(X(50),25,X(50),65,'#DB2777',2)+tx(X(50),20,'평균 50','#DB2777',10),`분산 <b>${2*s*s}</b> · 표준편차 <b>${f(s*Math.SQRT2)}</b> → 흩어질수록 커진다`]});
+lab('L15',g=>{const w=[1,2,3,4].map(i=>g('w'+i)),v=[2];w.forEach(x=>v.push(v[v.length-1]+x));const X=t=>12+t*6.6,C=['#6366F1','#DB2777','#F59E0B','#059669'],NM=['최솟값','Q₁','Q₂','Q₃','최댓값'],bx=(i)=>`<rect x="${X(v[i])}" y="38" width="${X(v[i+1])-X(v[i])}" height="34" fill="${C[i]}" fill-opacity=".22" stroke="${C[i]}" stroke-width="2"/>`;
+ let s=ln(X(v[0]),55,X(v[1]),55,C[0],3)+bx(1)+bx(2)+ln(X(v[3]),55,X(v[4]),55,C[3],3)+ln(X(v[0]),45,X(v[0]),65,C[0],3)+ln(X(v[4]),45,X(v[4]),65,C[3],3)+ln(X(v[2]),38,X(v[2]),72,'#16233B',3);
+ for(let i=0;i<4;i++){for(let j=1;j<4;j++)s+=ci(X(v[i]+w[i]*j/4),55,2.5,C[i]);s+=tx(X((v[i]+v[i+1])/2),84,'25%',C[i],8.5)}
+ v.forEach((t,k)=>{s+=tx(X(t),k%2?30:20,t,'#16233B',10)+tx(X(t),k%2?108:98,NM[k],'#6B7A90',9)});
+ return[s,`최솟값 ${v[0]} · Q₁ ${v[1]} · Q₂ ${v[2]} · Q₃ ${v[3]} · 최댓값 ${v[4]} · Q₃−Q₁ = <b>${v[3]-v[1]}</b> → 네 구간의 길이가 달라도 각 구간에 자료의 <b>25%</b>씩 들어 있다`]});
+lab('L16',g=>{const k=g('k'),e=[2,-1.5,1,-2,.5,2,-1,1.5,-2,.5];let s=ln(15,190,270,190,'#B8C2CF')+ln(15,10,15,190,'#B8C2CF');
+ e.forEach((n,i)=>{const y=5+k*.9*(i+1-5.5)+n*.5;s+=`<circle cx="${15+(i+1)*24}" cy="${190-y*17}" r="5" fill="#4F46E5"/>`});
+ return[s,k>.25?'양의 상관관계: x가 커지면 y도 대체로 커진다':k<-.25?'음의 상관관계: x가 커지면 y는 대체로 작아진다':'상관관계가 없다']});
+(function(){let n=0,h='',o=0;document.querySelectorAll('main>*').forEach(e=>{if(e.classList.contains('cb')){const s=e.querySelector('span');h+=(o?'</ul>':'')+`<div class="tc"><i style="background:${s.style.background}"></i>${s.textContent}. ${e.querySelector('h2').textContent}</div><ul>`;o=1}else if(e.classList.contains('concept')){n++;e.id='c'+n;e.querySelector('.cn').textContent=n;h+=`<li><a href="#c${n}">#${n} ${e.querySelector('h3').textContent}</a></li>`}});$('#toc').innerHTML=h+'</ul>'})();
+
+const sr=n=>sg(Math.round(n*100)/100),pc=(d,C,R)=>[C[0]+R*Math.cos(d*PI/180),C[1]+R*Math.sin(d*PI/180)];let zi=0;
+function mk(t,spec,fn){const h=[...document.querySelectorAll('.concept h3')].find(e=>e.textContent===t);if(!h){console.log('miss',t);return}const id='Z'+(++zi),d=document.createElement('div');d.className='lab';d.id=id;d.innerHTML='<span class="bd">직접 움직여보세요</span><svg viewBox="0 0 300 150"></svg><div class="ctl">'+spec.split(';').map(x=>{const[n,a,b,s,v,l]=x.split(',');return`<label>${l} <input type="range" name="${n}" min="${a}" max="${b}" step="${s}" value="${v}"><b></b></label>`}).join('')+'</div><div class="ro"></div>';h.closest('.concept').querySelector('.def').before(d);lab(id,fn)}
+const dsh=(p,c)=>p.replace('fill="none"','fill="none" stroke-dasharray="5 4"').replace('stroke="#7C3AED"','stroke="'+c+'"');
+mk('무리수와 근호의 계산','n,1,50,1,10,n',g=>{const n=g('n'),r=V(n),k=Math.floor(r),X=v=>15+v*35;return[ln(10,70,290,70,'#B8C2CF')+[0,1,2,3,4,5,6,7,8].map(i=>ln(X(i),66,X(i),74,'#B8C2CF')+tx(X(i),90,i,'#6B7A90',9)).join('')+ln(X(k),70,X(r),70,'#DB2777',4)+ci(X(r),70,6,'#2563EB')+tx(X(r),52,'√'+n,'#2563EB',12),`√${n} ≈ ${f(r)} · ${k*k==n?'딱 떨어지는 유리수':`무리수: 정수부분 <b>${k}</b>, 소수부분 <b>√${n}−${k}</b> ≈ ${f(r-k)}`}`]});
+mk('제곱근의 곱셈·나눗셈, 덧셈·뺄셈','p,1,12,1,3,p;q,1,12,1,5,q',g=>{const p=g('p'),q=g('q'),w=V(p)*30,h=V(q)*30;return[rc(10,10,w,h,'#2563EB')+tx(10+w/2,15+h/2,'넓이 √'+p*q,'#fff',11)+tx(10+w/2,h+26,'√'+p,'#16233B',10)+tx(w+26,15+h/2,'√'+q,'#16233B',10),`√${p}×√${q} = ${f(V(p)*V(q))} = √${p*q} ≈ ${f(V(p*q))}${Number.isInteger(V(p*q))?' (딱 떨어짐)':''}`]});
+mk('분모의 유리화','a,1,9,1,3,a;b,2,10,1,2,b',g=>{const a=g('a'),b=g('b'),u=a/V(b),w=a*V(b)/b;return[rc(10,30,u*32,26,'#2563EB')+tx(20+u*32,48,a+'/√'+b,'#16233B',11)+rc(10,80,w*32,26,'#34D399')+tx(20+w*32,98,a+'√'+b+'/'+b,'#16233B',11),`${a}/√${b} = <b>${f(u)}</b> &nbsp; ${a}√${b}/${b} = <b>${f(w)}</b> → 값은 같고 분모만 유리수`]});
+mk('제곱근표 읽기','r,51,98,1,57,행(×0.1);c,0,9,1,3,열',g=>{const r=g('r'),c=g('c');let s='';for(let i=-1;i<=1;i++)for(let j=0;j<10;j++){const v=V((r+i)/10+j/100),x=10+j*28,y=50+i*30;s+=rc(x,y,28,30,i==0&&j==c?'#FDE68A':'#F3F6F5','#DCE6E2')+tx(x+14,y+19,v.toFixed(3),'#16233B',8.5)}return[s+[0,1,2,3,4,5,6,7,8,9].map(j=>tx(24+j*28,18,j,'#4F46E5',10)).join(''),`√${(r/10+c/100).toFixed(2)} ≈ <b>${V(r/10+c/100).toFixed(3)}</b> (행 ${(r/10).toFixed(1)} · 열 ${c})`]});
+mk('인수분해','m,1,5,1,3,m;a,1,5,1,2,a;b,1,5,1,2,b',g=>{const m=g('m'),a=g('a'),b=g('b'),k=24;return[rc(10,10,a*k,m*k,'#059669')+tx(10+a*k/2,15+m*k/2,m+'·'+a,'#fff',12)+rc(10+a*k,10,b*k,m*k,'#34D399')+tx(10+a*k+b*k/2,15+m*k/2,m+'·'+b,'#fff',12),`${m}·${a}+${m}·${b} = <b>${m}(${a}+${b})</b> = ${m*(a+b)} → 공통인수 ${m}로 묶는다`]});
+mk('곱셈공식으로 분모의 유리화','a,2,9,1,5,a;b,1,8,1,2,b',g=>{const a=g('a'),b0=g('b'),b=b0==a?b0+1:b0,u=1/(V(a)+V(b)),w=(V(a)-V(b))/(a-b);return[rc(10,35,u*400,26,'#059669')+rc(10,85,w*400,26,'#34D399')+tx(10+u*200,52,'1/(√'+a+'+√'+b+')','#fff',11)+tx(10+w*200,102,'(√'+a+'−√'+b+')/'+(a-b),'#16233B',11),`${f(u)} = ${f(w)} → 분모가 <b>${a-b}</b>(유리수)로 바뀐다`]});
+mk('복잡한 식의 인수분해','x,-4,6,1,3,x',g=>{const x=g('x'),y=(x-1)*(x-2);return[grid+para(1,1.5,-.25,'#059669')+(Math.abs(y)<6.5?ci(120+x*18,120-y*18,5,'#DB2777'):''),`x=${x}: (x+1)²−5(x+1)+6 = <b>${(x+1)**2-5*(x+1)+6}</b> · (x−1)(x−2) = <b>${y}</b> → 같다`,'0 0 240 240']});
+mk('인수분해의 활용','a,50,120,1,101,a;b,1,49,1,49,b',g=>{const a=g('a'),b=g('b'),A=a*.83,B=b*.83,ox=88,oy=24,x1=ox+A,y1=oy+A,dk='#16233B',pk='#DB2777',gn='#059669',br=(p,q,r,s,c)=>ln(p,q,r,s,c,1.3)+(p==r?ln(p-3,q,p+3,q,c,1.3)+ln(r-3,s,r+3,s,c,1.3):ln(p,q-3,p,q+3,c,1.3)+ln(r,s-3,r,s+3,c,1.3)),t1=A-B>=22;
+ return[rc(ox,oy,A,A,'#059669')+rc(x1-B,y1-B,B,B,'#fff','#059669')+(t1?tx(ox+A/2,oy+(A-B)/2+4,'a²−b²','#fff',11):'')+(B>=20?tx(x1-B/2,y1-B/2+4,'b²',gn,10):'')
+ +br(ox,oy-6,x1,oy-6,dk)+tx(ox+A/2,oy-11,'a',dk,11)+br(ox-6,oy,ox-6,y1,dk)+tx(ox-15,oy+A/2+4,'a',dk,11)
+ +br(ox,y1+6,x1-B,y1+6,gn)+(t1?tx(ox+(A-B)/2,y1+19,'a−b',gn,10):'')+br(x1-B,y1+6,x1,y1+6,pk)+tx(x1-B/2,y1+19,'b',pk,11)
+ +br(x1+6,oy,x1+6,y1-B,gn)+(t1?tx(x1+19,oy+(A-B)/2+4,'a−b',gn,10):'')+br(x1+6,y1-B,x1+6,y1,pk)+tx(x1+19,y1-B/2+4,'b',pk,11),
+ `${a}²−${b}² = (${a}+${b})(${a}−${b}) = ${a+b}×${a-b} = <b>${(a+b)*(a-b)}</b> · 큰 정사각형 한 변 a, 작은 정사각형 한 변 b`]});
+mk('이차방정식의 풀이','a,1,3,1,1,a;b,-8,8,1,-4,b;c,-8,8,1,-1,c',g=>{const a=g('a'),b=g('b'),c=g('c'),D=b*b-4*a*c;let s=grid+para(a,-b/(2*a),c-b*b/(4*a),'#7C3AED'),m;if(D>=0){const r=[(-b-V(D))/(2*a),(-b+V(D))/(2*a)];r.forEach(x=>s+=ci(120+x*18,120,5,'#DB2777'));m=`x = (${-b} ± √${D}) / ${2*a} = ${f(r[0])}, ${f(r[1])}`}else m='D&lt;0 → 실근 없음';return[s,`D=${b}²−4·${a}·${c}=${D} → ${m}`,'0 0 240 240']});
+mk('이차방정식의 해와 중근 조건','k,0,16,1,5,k',g=>{const k=g('k'),D=36-4*k;return[grid+para(1,-3,k-9,'#7C3AED')+(D==0?ci(66,120,6,'#DB2777'):''),`x²+6x+${k}=0 → D=${D} → ${D>0?'서로 다른 두 근':D==0?'<b>중근 x=−3</b> ((6/2)²=9)':'근이 없다'}`,'0 0 240 240']});
+mk('복잡한 이차방정식의 풀이','n,0,2,1,0,곱하는 수 10ⁿ의 n',g=>{const n=g('n'),co=[.1,-.3,.2].map(v=>+(v*10**n).toFixed(2));return[tx(150,75,`${co[0]}x²${sg(co[1])}x${sg(co[2])} = 0`,'#7C3AED',22),n==0?'소수 계수 → 10의 거듭제곱을 곱해 정수로 만든다':n==1?'모두 정수 → x²−3x+2=0 → (x−1)(x−2)=0 → <b>x=1, 2</b>':'100을 곱해도 해는 그대로 x=1, 2']});
+mk('이차방정식의 활용','x,1,8,1,3,x',g=>{const x=g('x'),b0=128,k=.55,X=i=>26+i*32,t=b0-61*k,v=x*x+(x+1)**2;let s=tx(150,18,'x² + (x+1)² = 61','#7C3AED',15)+ln(10,t,290,t,'#DB2777',1,'stroke-dasharray="4"')+tx(16,t-5,'61','#DB2777',10)+ln(10,b0,290,b0,'#B8C2CF',1)+tx(12,b0+13,'x =','#6B7A90',9);
+ for(let i=1;i<=8;i++){const w=i*i+(i+1)**2;s+=rc(X(i)-11,b0-w*k,22,w*k,i==x?(w==61?'#059669':'#7C3AED'):'#C9B8F5')+tx(X(i),b0+13,i,i==x?'#7C3AED':'#6B7A90',10)}
+ s+=tx(X(x),b0-v*k-5,v,v==61?'#059669':'#7C3AED',11);
+ return[s,`연속한 두 자연수를 x, x+1이라 하면 <b>x²+(x+1)²=61</b><br>x=${x} 대입 → ${x}²+${x+1}² = ${x*x}+${(x+1)**2} = <b>${v}</b>${v==61?' = 61 ✔ 해!':v<61?' &lt; 61 → x를 더 키워 보세요':' &gt; 61 → x를 줄여 보세요'}<br>식 정리: 2x²+2x−60=0 → x²+x−30=0 → (x−5)(x+6)=0 → x=5 또는 −6, 자연수는 5이므로 <b>5, 6</b>`]});
+mk('일반형과 식 구하기','a,-3,3,.5,1,a;b,-8,8,1,-4,b;c,-8,8,1,-3,c',g=>{const a=g('a')||.5,b=g('b'),c=g('c'),p=-b/(2*a),q=c-b*b/(4*a);return[grid+ln(120+p*18,0,120+p*18,240,'#B8C2CF',1,'stroke-dasharray="4"')+para(a,p,q,'#D97706')+ci(120+p*18,120-q*18,5,'#DB2777')+ci(120,120-c*18,4,'#059669'),`y=${a}x²${sg(b)}x${sg(c)} → <b>y=${a}(x${p?sr(-p):''})²${sr(q)}</b> · 꼭짓점 (${f(p)}, ${f(q)}) · y절편 ${c}`,'0 0 240 240']});
+mk('이차함수의 뜻과 y=ax²의 그래프','a,-3,3,.5,1,a',g=>{const a=g('a')||.5;let s=grid+para(a,0,0,'#D97706');[1,2].forEach(x=>[x,-x].forEach(X=>{const y=a*X*X;if(Math.abs(y)<6.5)s+=ci(120+X*18,120-y*18,4,'#DB2777')}));return[s,`y=${a}x² · ${a>0?'아래로':'위로'} 볼록 · |a|=${Math.abs(a)}가 클수록 폭이 좁다 · (1, ${a}), (2, ${4*a})`,'0 0 240 240']});
+mk('그래프의 평행이동','p,-4,4,1,2,x축으로 p;q,-4,4,1,1,y축으로 q',g=>{const p=g('p'),q=g('q');return[grid+dsh(para(1,0,0,'#B8C2CF'),'#B8C2CF')+para(1,p,q,'#D97706')+ci(120+p*18,120-q*18,5,'#DB2777'),`y=x² → <b>y=${p?`(x${sg(-p)})²`:'x²'}${q?sg(q):''}</b> · 꼭짓점 (${p}, ${q}), 축 x=${p}`,'0 0 240 240']});
+mk('계수의 부호와 식 구하기','a,-3,3,.5,1,a;b,-8,8,1,2,b;c,-8,8,1,-2,c',g=>{const a=g('a')||.5,b=g('b'),c=g('c'),p=-b/(2*a),q=c-b*b/(4*a);return[grid+ln(120+p*18,0,120+p*18,240,'#B8C2CF',1,'stroke-dasharray="4"')+para(a,p,q,'#D97706')+ci(120,120-c*18,5,'#059669'),`a${a>0?'&gt;0 아래로':'&lt;0 위로'} 볼록 · ${b==0?'b=0, 축이 y축':a*b>0?'a,b 같은 부호 → 축이 y축 왼쪽':'a,b 다른 부호 → 축이 y축 오른쪽'} · c=${c}, y절편이 x축 ${c>0?'위':c<0?'아래':'위(원점)'}`,'0 0 240 240']});
+mk('이차함수의 활용','x,1,9,1,3,가로 x',g=>{const x=g('x'),X=v=>20+v*26,Y=v=>140-v*4.8;let d='';for(let i=0;i<=10;i+=.5)d+=(d?'L':'M')+X(i)+' '+Y(i*(10-i));return[`<path d="${d}" fill="none" stroke="#D97706" stroke-width="2.5"/>`+ln(X(5),20,X(5),140,'#B8C2CF',1,'stroke-dasharray="4"')+ci(X(x),Y(x*(10-x)),6,'#DB2777'),`가로 ${x}, 세로 ${10-x} → 넓이 <b>${x*(10-x)}</b> · y=−(x−5)²+25, x=5일 때 최댓값 25`]});
+mk('특수각의 삼각비와 삼각형의 넓이','i,0,4,1,1,각 (0·30·45·60·90)',g=>{const i=g('i'),A=[0,30,45,60,90][i],r=A*PI/180,x=20+110*Math.cos(r),y=135-110*Math.sin(r),S=['0','1/2','√2/2','√3/2','1'],C=['1','√3/2','√2/2','1/2','0'],T=['0','√3/3','1','√3','정의 안 됨'];return[`<polygon points="20,135 ${x},135 ${x},${y}" fill="#FCE8F1" stroke="#DB2777" stroke-width="2"/>`+tx(62,128,A+'°','#DB2777',12),`∠A=${A}° → sin <b>${S[i]}</b> · cos <b>${C[i]}</b> · tan <b>${T[i]}</b>`]});
+mk('직각삼각형의 변의 길이','c,4,12,1,10,빗변 c;A,10,80,1,35,∠A',g=>{const c=g('c'),A=g('A'),r=A*PI/180,k=10,x=20+c*Math.cos(r)*k,y=135-c*Math.sin(r)*k;return[`<polygon points="20,135 ${x},135 ${x},${y}" fill="#FCE8F1" stroke="#DB2777" stroke-width="2"/>`+ra([x,135],[20,135],[x,y])+tx((20+x)/2,148,'b','#6B7A90',10)+tx(x+10,(135+y)/2,'a','#6B7A90',10),`높이 a=c·sinA=<b>${f(c*Math.sin(r))}</b> · 밑변 b=c·cosA=<b>${f(c*Math.cos(r))}</b> · tanA=a/b=${f(Math.tan(r))}`]});
+mk('일반 삼각형의 변의 길이와 높이','B,20,80,1,45,∠B;c,4,10,1,6,AB;a,8,14,1,10,BC',g=>{const B=g('B')*PI/180,c=g('c'),a=g('a'),k=12,h=c*Math.sin(B),bh=c*Math.cos(B),ch=a-bh,Ax=20+bh*k,Ay=135-h*k;return[`<polygon points="20,135 ${20+a*k},135 ${Ax},${Ay}" fill="#FCE8F1" stroke="#DB2777" stroke-width="2"/>`+ln(Ax,Ay,Ax,135,'#4F46E5',1.5,'stroke-dasharray="4"')+ra([Ax,135],[Ax,Ay],[20+a*k,135])+tx(20,148,'B','#16233B',11)+tx(20+a*k,148,'C','#16233B',11)+tx(Ax,Ay-6,'A','#16233B',11)+tx(Ax+8,(Ay+135)/2,'H','#4F46E5',10),`AH=c·sinB=${f(h)} · BH=c·cosB=${f(bh)} · CH=${a}−BH=${f(ch)} → AC=√(AH²+CH²)=<b>${f(V(h*h+ch*ch))}</b>`]});
+mk('사각형의 넓이','a,2,8,1,5,a;b,2,8,1,3,b;x,20,160,1,60,x°',g=>{const a=g('a'),b=g('b'),X=g('x'),x=X*PI/180,U=[[0,0],[a,0],[a+b*Math.cos(x),-b*Math.sin(x)],[b*Math.cos(x),-b*Math.sin(x)]],F=fit(U,300,150,26),[P,R,W,Q]=U.map(F),i='#16233B',dd=(u,v)=>Math.hypot(u[0]-v[0],u[1]-v[1]),rr=(V,A,B)=>Math.max(8,Math.min(18,.3*Math.min(dd(V,A),dd(V,B))));return[poly([P,R,W,Q],'#DB2777')+tk(P,R,1,i)+tk(Q,W,1,i)+tk(P,Q,2,i)+tk(R,W,2,i)+am(P,R,Q,rr(P,R,Q),'#DB2777')+am(W,Q,R,rr(W,Q,R),'#DB2777')+am(R,P,W,rr(R,P,W)-3,'#4F46E5',2)+am(Q,P,W,rr(Q,P,W)-3,'#4F46E5',2),`S = ab·sin x = ${a}·${b}·sin${X}° = <b>${f(a*b*Math.sin(x))}</b> · 같은 눈금의 변, 같은 표시의 각은 크기가 같다(마주 보는 변·각)`]});
+mk('현·접선·내접사각형','t,0,359,5,40,접점의 위치',g=>{const t=g('t'),O=[150,75],A=pc(t,O,55),d=[-Math.sin(t*PI/180),Math.cos(t*PI/180)],T=[A[0]+d[0]*45,A[1]+d[1]*45],U=[A[0]-d[0]*45,A[1]-d[1]*45];return[`<circle cx="150" cy="75" r="55" fill="none" stroke="#0D9488" stroke-width="2"/>`+ln(T[0],T[1],U[0],U[1],'#DB2777',2)+ln(O[0],O[1],A[0],A[1],'#4F46E5',2)+ra(A,O,T)+ci(A[0],A[1],4,'#DB2777')+tx(O[0],O[1]+14,'O','#16233B',11),`접선과 반지름 OA가 이루는 각 = <b>${Math.round(ang(A,O,T))}°</b> → 접선은 접점을 지나는 반지름에 수직`]});
+mk('현의 수직이등분선과 현의 길이','d,0,9,1,6,중심에서 거리',g=>{const d=g('d'),k=7,y=75-d*k,h=V(100-d*d)*k,L=[150-h,y],R=[150+h,y],M=[150,y],O=[150,75];return[`<circle cx="150" cy="75" r="70" fill="none" stroke="#0D9488" stroke-width="2"/>`+ln(L[0],y,R[0],y,'#DB2777',2.5)+ln(150,75,150,y,'#4F46E5',1.5,'stroke-dasharray="4"')+ci(150,75,3,'#16233B')+ci(150,y,3,'#DB2777')+tk(L,M,2,'#DB2777')+tk(M,R,2,'#DB2777')+ra(M,O,R,'#4F46E5')+tx(158,75-d*k/2+4,d,'#4F46E5',10),`반지름 10, 거리 ${d} → 현의 길이 = 2√(10²−${d}²) = <b>${f(2*V(100-d*d))}</b> · 수직(직각 표시)이면 양쪽 길이가 같다(같은 눈금)`]});
+mk('원의 접선과 접선의 길이','po,5,10,1,7,PO',g=>{const po=g('po'),k=14,r=4,al=Math.acos(r/po),O=[70,75],P=[70+po*k,75],T1=[70+r*k*Math.cos(al),75-r*k*Math.sin(al)],T2=[T1[0],150-T1[1]];return[`<circle cx="70" cy="75" r="${r*k}" fill="none" stroke="#0D9488" stroke-width="2"/>`+ln(P[0],P[1],T1[0],T1[1],'#DB2777',2)+ln(P[0],P[1],T2[0],T2[1],'#DB2777',2)+ln(70,75,T1[0],T1[1],'#4F46E5',1.5)+ln(70,75,T2[0],T2[1],'#4F46E5',1.5)+tk(P,T1,2,'#DB2777')+tk(P,T2,2,'#DB2777')+tk(O,T1,1,'#4F46E5')+tk(O,T2,1,'#4F46E5')+ra(T1,O,P)+ra(T2,O,P)+ci(P[0],P[1],4,'#DB2777')+tx(P[0]+8,P[1]+14,'P','#16233B',11),`반지름 4, PO=${po} → PA=PB=√(${po}²−4²)=<b>${f(V(po*po-16))}</b> · 같은 눈금 = 같은 길이, 접점에서 직각`]});
+mk('삼각형의 내접원과 외접사각형','x,1,6,1,2,x;y,1,6,1,3,y;z,1,6,1,4,z',g=>{const x=g('x'),y=g('y'),z=g('z'),a=y+z,b=z+x,c=x+y,s=x+y+z,S=V(s*x*y*z),r=S/s,cb=(a*a+c*c-b*b)/(2*a*c),sb=V(1-cb*cb),w=a+b+c,B0=[0,0],C0=[a,0],A0=[c*cb,-c*sb],I0=[(a*A0[0]+b*B0[0]+c*C0[0])/w,(a*A0[1]+b*B0[1]+c*C0[1])/w],F0=fit([A0,B0,C0],260,190,28),B=F0(B0),C=F0(C0),A=F0(A0),I=F0(I0),k=(C[0]-B[0])/a,pj=(P,Q)=>{const dx=Q[0]-P[0],dy=Q[1]-P[1],u=((I[0]-P[0])*dx+(I[1]-P[1])*dy)/(dx*dx+dy*dy);return[P[0]+u*dx,P[1]+u*dy]},F=pj(A,B),G=pj(B,C),H=pj(C,A),pk='#DB2777',bl='#4F46E5',am_='#F59E0B';return[poly([A,B,C],'#0D9488')+`<circle cx="${I[0]}" cy="${I[1]}" r="${r*k}" fill="#fff" fill-opacity=".6" stroke="#DB2777" stroke-width="2"/>`+ln(I[0],I[1],F[0],F[1],'#DB2777',1.5,'stroke-dasharray="4 3"')+ln(I[0],I[1],G[0],G[1],'#DB2777',1.5,'stroke-dasharray="4 3"')+ln(I[0],I[1],H[0],H[1],'#DB2777',1.5,'stroke-dasharray="4 3"')+ci(F[0],F[1],3.5,'#0D9488')+ci(G[0],G[1],3.5,'#0D9488')+ci(H[0],H[1],3.5,'#0D9488')+tk(A,F,1,pk)+tk(A,H,1,pk)+tk(B,F,2,bl)+tk(B,G,2,bl)+tk(C,G,3,am_)+tk(C,H,3,am_)+ra(F,I,A)+ra(G,I,B)+ra(H,I,C)+ci(I[0],I[1],2.5,'#DB2777')+tx((I[0]+G[0])/2+9,(I[1]+G[1])/2+4,'r','#DB2777',11),`접점까지 x=${x}, y=${y}, z=${z} (같은 눈금 = 같은 길이) → 둘레 2(x+y+z)=<b>${2*s}</b> · r=${f(r)} · 넓이 ½r(a+b+c)=<b>${f(S)}</b> · 중심 I에서 접점까지의 반지름 r은 각 변에 수직(직각 표시)`,'0 0 260 190']});
+mk('원주각의 크기와 호의 길이','t,20,160,1,100,중심각',g=>{const t=g('t'),O=[150,75],A=pc(270-t/2,O,55),B=pc(270+t/2,O,55),P=pc(90,O,55),k='#DB2777',i='#4F46E5';return[`<circle cx="150" cy="75" r="55" fill="none" stroke="#B8C2CF" stroke-width="2"/><path d="M${A[0]} ${A[1]} A55 55 0 0 1 ${B[0]} ${B[1]}" fill="none" stroke="#0D9488" stroke-width="4"/>`+ln(O[0],O[1],A[0],A[1],i,1.5)+ln(O[0],O[1],B[0],B[1],i,1.5)+ln(O[0],O[1],P[0],P[1],i,1,'stroke-dasharray="3"')+ln(P[0],P[1],A[0],A[1],k,1.5)+ln(P[0],P[1],B[0],B[1],k,1.5)+tk(O,A,1,i)+tk(O,B,1,i)+tk(O,P,1,i)+tk(P,A,2,k)+tk(P,B,2,k)+am(O,A,B,14,i,2)+am(P,A,B,22,k)+tx(P[0],P[1]+14,'P','#16233B',11),`중심각 ${t}°(두 줄) → 원주각 <b>${t/2}°</b>(한 줄) · 호의 길이(반지름 3) = 2π·3·${t}/360 = <b>${f(2*PI*3*t/360)}</b> · 눈금이 같은 선분은 길이가 같다(OA=OB=OP, PA=PB)`]});
+mk('접선과 현이 이루는 각','t,30,170,1,100,중심각 ∠AOB',g=>{const t=g('t'),O=[150,70],A=pc(90,O,55),B=pc(90+t,O,55),Cc=pc(270+t/2,O,55),T=[A[0]-70,A[1]],E=[A[0]+70,A[1]],k='#DB2777';return[`<circle cx="150" cy="70" r="55" fill="none" stroke="#0D9488" stroke-width="2"/>`+ln(T[0],T[1],E[0],E[1],'#16233B',2)+ln(A[0],A[1],B[0],B[1],'#4F46E5',2)+ln(Cc[0],Cc[1],A[0],A[1],'#B8C2CF',1.5)+ln(Cc[0],Cc[1],B[0],B[1],'#B8C2CF',1.5)+ln(O[0],O[1],A[0],A[1],'#B8C2CF',1,'stroke-dasharray="3"')+ln(O[0],O[1],B[0],B[1],'#B8C2CF',1,'stroke-dasharray="3"')+am(A,T,B,20,k)+am(Cc,A,B,22,k)+am(O,A,B,14,'#4F46E5',2)+tx(A[0],A[1]+14,'A')+tx(B[0]-8,B[1],'B')+tx(Cc[0],Cc[1]-6,'C'),`접선과 현 AB가 이루는 각 <b>${Math.round(an(A,T,B))}°</b> = 원주각 ∠ACB <b>${Math.round(an(Cc,A,B))}°</b> (같은 호 표시 = 같은 크기) · 중심각 ${t}°는 두 줄 = 2배`]});
+mk('산포도·상자그림·산점도','x,2,14,1,8,마지막 값',g=>{const x=g('x'),d=[2,4,x],m=(6+x)/3,dv=d.map(v=>v-m),vr=dv.reduce((a,b)=>a+b*b,0)/3;return[ln(10,75,290,75,'#DB2777',1.5)+tx(30,70,'평균','#DB2777',9)+d.map((v,i)=>rc(70+i*70,dv[i]>=0?75-dv[i]*8:75,40,Math.abs(dv[i])*8,'#4F46E5')+tx(90+i*70,dv[i]>=0?75-dv[i]*8-4:75+Math.abs(dv[i])*8+12,v,'#16233B',11)).join(''),`평균 ${f(m)} · 편차 ${dv.map(f).join(', ')} (합 ${f(dv.reduce((a,b)=>a+b))}) · 분산 ${f(vr)} · 표준편차 <b>${f(V(vr))}</b>`]});
+
+fx(document.querySelector('main'));
+// 인트로: 칠판 위에 자라나는 제곱근 나선 (테오도로스의 나선)
+(function(){const cv=$('#ic'),ctx=cv.getContext('2d'),it=$('#intro'),rv=$('#irv'),rt=$('#irt'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ let W=0,H=0,N=16,prog=0,rot=-.9,vr=0,sc=0,drag=0,lx=0,ly=0,hov=0,last=performance.now(),key='';const V={};
+ const Pt=[[0,0],[1,0]];for(let k=1;k<40;k++){const[x,y]=Pt[k],l=Math.hypot(x,y);Pt.push([x-y/l,y+x/l])}
+ function size(){const d=Math.min(2,devicePixelRatio||1);W=it.clientWidth;H=it.clientHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
+ addEventListener('resize',size);size();
+ const layout=()=>W>=820?{cx:W*.66,cy:H*.5,R:Math.min(W*.3,H*.42)}:{cx:W*.5,cy:H*.33,R:Math.min(W*.44,H*.27)};
+ const S=(p,L)=>{const c=Math.cos(rot),s=Math.sin(rot);return[L.cx+(p[0]*c-p[1]*s)*sc,L.cy+(p[0]*s+p[1]*c)*sc]};
+ function lbl(k,x,y,col,suf){ctx.font='italic 600 14px Georgia,serif';const t=String(k),rw=ctx.measureText('√').width,tw=ctx.measureText(t).width,x0=x-(rw+tw+(suf?ctx.measureText(suf).width:0))/2;ctx.fillStyle=col;ctx.strokeStyle=col;ctx.textBaseline='middle';ctx.fillText('√',x0,y);ctx.fillText(t,x0+rw,y);ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(x0+rw*.8,y-9);ctx.lineTo(x0+rw+tw+1,y-9);ctx.stroke();if(suf)ctx.fillText(suf,x0+rw+tw+2,y)}
+ function info(k){const v=Math.sqrt(k),I=Number.isInteger(v),sig='√'+k+(I?' = '+v:' ≈ '+v.toFixed(3)),kk=sig+'|'+(k==N+1);if(kk!==key){key=kk;rv.innerHTML='<span>'+sig+'</span>';fx(rv);rt.textContent=I?'제곱수라서 딱 떨어지는 값 (노란 점)':'무리수 · 빗변의 길이'+(k==N+1?' (가장 바깥 삼각형)':'')}}
+ function frame(now){requestAnimationFrame(frame);const dt=Math.min(.05,(now-last)/1000);last=now;if(it.getBoundingClientRect().bottom<=0)return;
+  if(still)prog=N;else if(prog<N)prog=Math.min(N,prog+dt*2.4);else if(prog>N)prog=Math.max(N,prog-dt*5);
+  if(!drag){rot+=(vr+(still?0:.045))*dt;vr*=Math.pow(.06,dt)}
+  const L=layout(),tS=L.R/Math.sqrt(Math.max(N+1,4));sc=sc?sc+(tS-sc)*Math.min(1,dt*4):tS*.4;
+  ctx.clearRect(0,0,W,H);ctx.lineJoin='round';
+  const K=Math.floor(prog),fr=prog-K,O=S(Pt[0],L),T=K+(fr>0?1:0);
+  for(let j=1;j<=T;j++){const B=S(Pt[j],L),C=j<=K?S(Pt[j+1],L):S([Pt[j][0]+(Pt[j+1][0]-Pt[j][0])*fr,Pt[j][1]+(Pt[j+1][1]-Pt[j][1])*fr],L);
+   ctx.beginPath();ctx.moveTo(O[0],O[1]);ctx.lineTo(B[0],B[1]);ctx.lineTo(C[0],C[1]);ctx.closePath();ctx.fillStyle='hsla('+((160+j*17)%360)+',55%,72%,.16)';ctx.fill();ctx.strokeStyle='rgba(238,244,234,.82)';ctx.lineWidth=1.4;ctx.stroke()}
+  for(const k in V)delete V[k];
+  for(let k=1;k<=K+1&&k<=N+1;k++){const p=S(Pt[k],L),I=Number.isInteger(Math.sqrt(k)),d=Math.hypot(p[0]-O[0],p[1]-O[1])||1,ux=(p[0]-O[0])/d,uy=(p[1]-O[1])/d;V[k]=p;
+   if(k==hov){ctx.beginPath();ctx.arc(p[0],p[1],11,0,6.283);ctx.strokeStyle='#F2D58A';ctx.lineWidth=1.5;ctx.stroke()}
+   ctx.beginPath();ctx.arc(p[0],p[1],I?6:3.2,0,6.283);ctx.fillStyle=I?'#F2D58A':'#EEF4EA';ctx.fill();
+   const x=p[0]+ux*20,y=p[1]+uy*20;if(k==1){ctx.font='italic 600 14px Georgia,serif';ctx.fillStyle='#F2D58A';ctx.textBaseline='middle';ctx.textAlign='center';ctx.fillText('1',x,y);ctx.textAlign='left'}else lbl(k,x,y,I?'#F2D58A':'#EEF4EA',I?' = '+Math.sqrt(k):'')}
+  ctx.beginPath();ctx.arc(O[0],O[1],4,0,6.283);ctx.fillStyle='#F7F4EA';ctx.fill();
+  info(hov&&V[hov]?hov:Math.min(K+1,N+1))}
+ const dn=e=>{drag=1;lx=e.clientX;ly=e.clientY;vr=0;cv.setPointerCapture(e.pointerId);cv.classList.add('dg')},up=()=>{drag=0;cv.classList.remove('dg')};
+ cv.addEventListener('pointerdown',dn);cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+ cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
+  if(drag){const L=layout(),dx=e.clientX-lx,dy=e.clientY-ly,rx=px-L.cx,ry=py-L.cy,da=(rx*dy-ry*dx)/(rx*rx+ry*ry+1);rot+=da;vr=Math.max(-3,Math.min(3,da*50));lx=e.clientX;ly=e.clientY}
+  else{hov=0;let b=34;for(const k in V){const d=Math.hypot(V[k][0]-px,V[k][1]-py);if(d<b){b=d;hov=+k}}}});
+ cv.addEventListener('pointerleave',()=>{hov=0});
+ $('#ib1').onclick=()=>{N=Math.max(2,N-1)};$('#ib2').onclick=()=>{N=Math.min(24,N+1)};$('#ib3').onclick=()=>{prog=0};
+ $('#ist').innerHTML='<span>'+document.querySelectorAll('.cb').length+' 단원</span><span>'+document.querySelectorAll('.concept').length+' 개념</span><span>'+document.querySelectorAll('.lab').length+' 체험</span>';
+ requestAnimationFrame(frame)})();
+// 목차·진행바
+const L=[...document.querySelectorAll('.side a')],M={};L.forEach(a=>M[a.hash.slice(1)]=a);
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){L.forEach(a=>a.classList.remove('on'));M[e.target.id].classList.add('on')}}),{rootMargin:'-15% 0px -70% 0px'}).observe&&document.querySelectorAll('.concept').forEach(c=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){L.forEach(a=>a.classList.remove('on'));M[c.id].classList.add('on')}}),{rootMargin:'-15% 0px -70% 0px'}).observe(c));
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=h.scrollTop/(h.scrollHeight-innerHeight)*100+'%'},{passive:true});
+</script>
+</body>
+</html>
