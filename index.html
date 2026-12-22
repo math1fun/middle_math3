@@ -65,6 +65,12 @@ summary{cursor:pointer;padding:10px 0;font-size:13.3px;font-weight:700;color:var
 .hint{margin-top:16px;font-size:11.5px;color:#9FBDB0}
 .st{display:flex;gap:14px;margin-top:6px;font-size:11.5px;color:#9FBDB0;letter-spacing:.04em}.st span+span::before{content:"·";margin-right:14px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.iw>*{animation:none;opacity:1}.go2 i{animation:none}}
+.gd{width:100%;max-width:520px;background:#fff;border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:12.8px;line-height:1.55}
+.gd p{margin:0 0 6px}.gd ul{list-style:none;margin:0;padding:0}.gd li{display:flex;gap:8px;align-items:baseline;padding:3px 6px;border-radius:6px}
+.gd li.on{background:var(--as);box-shadow:inset 3px 0 0 var(--amber)}
+.gd .key{flex:none;min-width:30px;text-align:center;font-weight:700;color:#fff;background:var(--a);border-radius:6px;padding:0 6px;font-size:11.5px}
+.now{width:100%;max-width:520px;margin-top:10px;padding:9px 12px;border-radius:8px;background:var(--as);color:#5F3806;font-size:12.8px}
+.lab .ro{max-width:520px}
 </style>
 </head>
 <body>
@@ -93,7 +99,7 @@ summary{cursor:pointer;padding:10px 0;font-size:13.3px;font-weight:700;color:var
 <div class="def"><p><b>제곱근:</b> 제곱해서 <span class="m">a</span>가 되는 수. <span class="m">a&gt;0</span>이면 양·음 두 개(절댓값 같고 부호 반대), <span class="m">a=0</span>이면 0 하나, <span class="m">a&lt;0</span>이면 없다.</p>
 <div class="f"><span class="m">√(a²)=|a|</span> → <span class="m">a&gt;0</span>이면 <span class="m">a</span>, <span class="m">a&lt;0</span>이면 <span class="m">−a</span></div>
 <ul><li>양수 제곱근: 근호 안 숫자가 클수록 크다 (<span class="m">√3&lt;√5</span>)</li><li>음수 제곱근: 근호 안 숫자가 클수록 작다 (<span class="m">−√5&lt;−√3</span>)</li></ul></div>
-<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. √((−3)²) + (−√5)² 의 값은?</b></p><p>A. 3 + 5 = <b>8</b> (근호를 풀 때 숫자는 그대로, 부호는 근호 앞의 부호)</p></div></details></section>
+<details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. √((−3)²) + (−√5)² 의 값은?</b></p><p>A. √9=3, (−√5)²=5 (음수도 제곱하면 양수) → 3 + 5 = <b>8</b></p></div></details></section>
 
 <section class="concept" id="c2" style="--a:#2563EB;--s:#EAF1FE"><div class="ch"><span class="cn">2</span><h3>무리수와 근호의 계산</h3></div>
 <div class="def"><p><b>실수 = 유리수 + 무리수.</b> 무리수는 분수로 나타낼 수 없는 수(순환하지 않는 무한소수, π, 근호를 못 없애는 제곱근).</p>
@@ -120,7 +126,7 @@ summary{cursor:pointer;padding:10px 0;font-size:13.3px;font-weight:700;color:var
 <details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. x²−5x+6을 인수분해하시오.</b></p><p>A. 곱이 6, 합이 −5인 두 수는 −2, −3 → <b>(x−2)(x−3)</b></p></div></details></section>
 
 <section class="concept" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn"></span><h3>곱셈공식으로 분모의 유리화</h3></div><div class="def"><p>분모가 두 수의 합 또는 차일 때, 가운데 부호만 반대인 수를 분자·분모에 곱한다.</p><div class="f"><span class="m">1/(√a+√b) = (√a−√b)/(a−b)</span></div><p>이 때 <span class="m">(a+b)(a−b)=a²−b²</span>을 이용해 분모의 근호가 없어진다.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 1/(√3+1)을 유리화하시오.</b></p><p>A. (√3−1)/((√3+1)(√3−1))=(√3−1)/2 → <b>(√3−1)/2</b></p></div></details></section>
-<section class="concept" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn"></span><h3>인수분해 공식 눈으로 확인하기</h3></div><div class="lab" id="L9"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 260 200"></svg><div class="ctl"><label>a <input type="range" name="a" min="1" max="5" step="1" value="2"><b></b></label><label>b <input type="range" name="b" min="1" max="5" step="1" value="3"><b></b></label></div><div class="ro"></div></div><div class="def"><div class="f"><span class="m">x²+(a+b)x+ab=(x+a)(x+b)</span></div><p><b>완전제곱식:</b> <span class="m">(a+b)²</span>, <span class="m">k(a+b)²</span> 꼴. 인수의 개수는 각 인수의 (지수+1)의 곱이다.</p></div></section>
+<section class="concept" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn"></span><h3>인수분해 공식 눈으로 확인하기</h3></div><div class="lab" id="L9"><span class="bd">직접 움직여보세요</span><svg viewBox="0 0 260 200"></svg><div class="ctl"><label>a <input type="range" name="a" min="1" max="5" step="1" value="2"><b></b></label><label>b <input type="range" name="b" min="1" max="5" step="1" value="3"><b></b></label></div><div class="ro"></div></div><div class="def"><div class="f"><span class="m">x²+(a+b)x+ab=(x+a)(x+b)</span></div><p><b>완전제곱식:</b> <span class="m">(a+b)²</span>, <span class="m">k(a+b)²</span> 꼴.</p></div></section>
 <section class="concept" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn"></span><h3>복잡한 식의 인수분해</h3></div><div class="def"><ul><li>공통인수로 묶은 뒤 공식 사용</li><li>공통부분은 <b>치환</b>했다가 되돌린다</li><li>항이 4개: 2-2 짝짓기 또는 3-1 짝짓기</li></ul></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. (x+1)²−5(x+1)+6, x²−y²+x+y를 인수분해하시오.</b></p><p>A. x+1=A로 치환: A²−5A+6=(A−2)(A−3)=<b>(x−1)(x−2)</b><br>(x+y)(x−y)+(x+y)=<b>(x+y)(x−y+1)</b></p></div></details></section>
 <section class="concept" style="--a:#059669;--s:#E7F6EF"><div class="ch"><span class="cn"></span><h3>인수분해의 활용</h3></div><div class="def"><p>수의 계산은 공식을 거꾸로 써서 간단히 하고, 식의 값은 식을 먼저 인수분해한 뒤 문자의 값을 대입한다.</p></div><details><summary>예제 풀어보기</summary><div class="eb"><p><b>Q. 101²−99²의 값은?</b></p><p>A. (101+99)(101−99)=200×2=<b>400</b></p></div></details></section>
 <div class="cb" id="ch3"><span style="background:#7C3AED">Ⅲ</span><h2>이차방정식</h2></div><p class="cs">풀이 방법 네 가지와 근의 개수</p>
@@ -230,14 +236,14 @@ function para(a,p,q,col){let d='';for(let x=-6;x<=6.01;x+=.2){const y=a*(x-p)*(x
 // 1 제곱근
 lab('L1',g=>{const a=g('a'),r=Math.sqrt(a),X=x=>150+x*25;let s=ln(10,35,290,35,'#B8C2CF');for(let i=-5;i<=5;i++)s+=ln(X(i),31,X(i),39,'#B8C2CF')+tx(X(i),55,i,'#6B7A90',9);
  s+=`<circle cx="${X(r)}" cy="35" r="6" fill="#2563EB"/><circle cx="${X(-r)}" cy="35" r="6" fill="#DB2777"/>`;
- s+=rc(10,60,r*14,r*14,'#EAF1FE','#2563EB')+tx(10+r*7,60+r*7+4,'넓이 '+a,'#16233B',11)+tx(18+r*14+30,70,'한 변 √'+a,'#2563EB',10);return[s,`<b>${a}</b>의 제곱근 = ±√${a} = ±${f(r)} · ${Number.isInteger(r)?'딱 떨어짐(유리수)':'근호를 못 없앰(무리수)'}`,'0 0 300 150']});
+ s+=rc(10,60,r*14,r*14,'#EAF1FE','#2563EB')+tx(Math.max(30,10+r*7),60+r*7+4,'넓이 '+a,'#16233B',11)+tx(18+r*14+30,70,'한 변 √'+a,'#2563EB',10);return[s,a==0?'<b>0</b>의 제곱근은 0 하나뿐':`<b>${a}</b>의 제곱근 = ±√${a} = ±${f(r)} · ${Number.isInteger(r)?'딱 떨어짐(유리수)':'근호를 못 없앰(무리수)'}`,'0 0 300 150']});
 // 2 (a+b)^2
 lab('L2',g=>{const a=g('a'),b=g('b'),k=Math.min(28,184/(a+b)),w=(u,v,c,t)=>`<rect x="${u*k+8}" y="${v*k+8}" width="${(u?0:0)+t[0]*k}" height="${t[1]*k}" fill="${c}" stroke="#fff" stroke-width="2"/>`+tx(8+u*k+t[0]*k/2,8+v*k+t[1]*k/2+4,t[2],'#fff',12);
  return[w(0,0,'#059669',[a,a,'a²'])+w(a,0,'#34D399',[b,a,'ab'])+w(0,a,'#34D399',[a,b,'ab'])+w(a,a,'#0D9488',[b,b,'b²']),`(${a}+${b})² = ${a*a} + 2·${a*b} + ${b*b} = <b>${(a+b)**2}</b>`]});
 // 3 판별식
 lab('L3',g=>{const a=g('a')||.5,b=g('b'),c=g('c'),D=b*b-4*a*c;let vx=-b/(2*a),s=grid+ln(120+vx*18,0,120+vx*18,240,'#B8C2CF',1,'stroke-dasharray="4"')+para(a,vx,c-b*b/(4*a),'#7C3AED')+ci(120+vx*18,120-(c-b*b/(4*a))*18,4,'#D97706')+ci(120,120-c*18,4,'#059669'),m;
  if(D>=0){const r=[(-b-Math.sqrt(D))/(2*a),(-b+Math.sqrt(D))/(2*a)];r.forEach(x=>s+=`<circle cx="${120+x*18}" cy="120" r="5" fill="#DB2777"/>`);m=D>0?`서로 다른 두 근 ${f(r[0])}, ${f(r[1])}`:`중근 x=${f(r[0])}`}else m='실근 없음';
- return[s,`D = ${b}²−4·${f(a)}·${c} = <b>${f(D)}</b> → ${m} · 축 x=${f(vx)}, y절편 ${c}`]});
+ return[s,`D = ${b<0?'('+f(b)+')':b}²−4·${a<0?'('+f(a)+')':f(a)}·${c<0?'('+f(c)+')':c} = <b>${f(D)}</b> → ${m} · 축 x=${f(vx)}, y절편 ${c}`]});
 // 4 이차함수
 lab('L4',g=>{const a=g('a')||.5,p=g('p'),q=g('q');let s=grid+ln(120+p*18,0,120+p*18,240,'#D97706',1,'stroke-dasharray="4"')+para(a,p,q,'#D97706')+`<circle cx="${120+p*18}" cy="${120-q*18}" r="5" fill="#DB2777"/>`;
  return[s,`y = ${f(a)}(x${p<0?'+'+-p:p>0?'−'+p:''})²${q<0?'−'+-q:q>0?'+'+q:''} · 꼭짓점 (${p}, ${q}) · ${a>0?'최솟값':'최댓값'} ${q}`]});
@@ -256,7 +262,7 @@ const sg=n=>n<0?'−'+-n:'+'+n,ang=(u,v,w)=>{const a=[v[0]-u[0],v[1]-u[1]],b=[w[
 lab('L8',g=>{const a=g('a'),b=g('b'),h=Math.hypot(a,b),k=40,X=x=>20+x*k,y0=160;
  return[ln(10,y0,290,y0,'#B8C2CF')+[0,1,2,3,4,5,6].map(i=>tx(X(i),y0+16,i,'#6B7A90',9)).join('')+`<polygon points="${X(0)},${y0} ${X(a)},${y0} ${X(a)},${y0-b*k}" fill="#EAF1FE" stroke="#2563EB" stroke-width="2"/><path d="M${X(a)} ${y0-b*k} A${h*k} ${h*k} 0 0 1 ${X(h)} ${y0}" fill="none" stroke="#DB2777" stroke-dasharray="4"/><circle cx="${X(h)}" cy="${y0}" r="5" fill="#DB2777"/>`,`빗변 = √(${a}²+${b}²) = <b>√${a*a+b*b}</b> ≈ ${f(h)} → 수직선 위의 점 P`]});
 lab('L9',g=>{const a=g('a'),b=g('b'),u=20,R=(x,y,w,h,c,t)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="#fff" stroke-width="2"/>`+tx(x+w/2,y+h/2+4,t,'#fff',12);
- return[R(6,6,88,88,'#059669','x²')+R(94,6,a*u,88,'#34D399','ax')+R(6,94,88,b*u,'#34D399','bx')+R(94,94,a*u,b*u,'#0D9488','ab'),`x²+${a+b}x+${a*b} = <b>(x+${a})(x+${b})</b> &nbsp;(x=4일 때 타일)`]});
+ return[R(6,6,80,80,'#059669','x²')+R(86,6,a*u,80,'#34D399','ax')+R(6,86,80,b*u,'#34D399','bx')+R(86,86,a*u,b*u,'#0D9488','ab'),`x²+${a+b}x+${a*b} = <b>(x+${a})(x+${b})</b> &nbsp;(x=4일 때 타일)`]});
 lab('L10',g=>{const A=g('p'),B=g('q'),S=A+B,Pr=A*B,m=S/2,q=-(((A-B)/2)**2);let s=grid+para(1,m,q,'#7C3AED');[A,B].forEach(x=>s+=`<circle cx="${120+x*18}" cy="120" r="5" fill="#DB2777"/>`);
  return[s,`α+β = <b>${S}</b>, αβ = <b>${Pr}</b> → x²${S?(Math.abs(S)==1?(S>0?'−':'+'):sg(-S))+'x':''}${Pr?sg(Pr):''} = 0`]});
 lab('L11',g=>{const a=g('a')||.5,p=g('p'),q=g('q'),m=g('m');let s=grid+para(a,p,q,'#B8C2CF').replace('fill="none"','fill="none" stroke-dasharray="5 4"'),t='원래 그래프(점선)';
@@ -283,10 +289,10 @@ function mk(t,spec,fn){const h=[...document.querySelectorAll('.concept h3')].fin
 const dsh=(p,c)=>p.replace('fill="none"','fill="none" stroke-dasharray="5 4"').replace('stroke="#7C3AED"','stroke="'+c+'"');
 mk('무리수와 근호의 계산','n,1,50,1,10,n',g=>{const n=g('n'),r=V(n),k=Math.floor(r),X=v=>15+v*35;return[ln(10,70,290,70,'#B8C2CF')+[0,1,2,3,4,5,6,7,8].map(i=>ln(X(i),66,X(i),74,'#B8C2CF')+tx(X(i),90,i,'#6B7A90',9)).join('')+ln(X(k),70,X(r),70,'#DB2777',4)+ci(X(r),70,6,'#2563EB')+tx(X(r),52,'√'+n,'#2563EB',12),`√${n} ≈ ${f(r)} · ${k*k==n?'딱 떨어지는 유리수':`무리수: 정수부분 <b>${k}</b>, 소수부분 <b>√${n}−${k}</b> ≈ ${f(r-k)}`}`]});
 mk('제곱근의 곱셈·나눗셈, 덧셈·뺄셈','p,1,12,1,3,p;q,1,12,1,5,q',g=>{const p=g('p'),q=g('q'),w=V(p)*30,h=V(q)*30;return[rc(10,10,w,h,'#2563EB')+tx(10+w/2,15+h/2,'넓이 √'+p*q,'#fff',11)+tx(10+w/2,h+26,'√'+p,'#16233B',10)+tx(w+26,15+h/2,'√'+q,'#16233B',10),`√${p}×√${q} = ${f(V(p)*V(q))} = √${p*q} ≈ ${f(V(p*q))}${Number.isInteger(V(p*q))?' (딱 떨어짐)':''}`]});
-mk('분모의 유리화','a,1,9,1,3,a;b,2,10,1,2,b',g=>{const a=g('a'),b=g('b'),u=a/V(b),w=a*V(b)/b;return[rc(10,30,u*32,26,'#2563EB')+tx(20+u*32,48,a+'/√'+b,'#16233B',11)+rc(10,80,w*32,26,'#34D399')+tx(20+w*32,98,a+'√'+b+'/'+b,'#16233B',11),`${a}/√${b} = <b>${f(u)}</b> &nbsp; ${a}√${b}/${b} = <b>${f(w)}</b> → 값은 같고 분모만 유리수`]});
+mk('분모의 유리화','a,1,9,1,3,a;b,2,10,1,2,b',g=>{const a=g('a'),b=g('b'),u=a/V(b),w=a*V(b)/b;return[rc(10,30,u*32,26,'#2563EB')+tx(40+u*32,48,a+'/√'+b,'#16233B',11)+rc(10,80,w*32,26,'#34D399')+tx(40+w*32,98,a+'√'+b+'/'+b,'#16233B',11),`${a}/√${b} = <b>${f(u)}</b> &nbsp; ${a}√${b}/${b} = <b>${f(w)}</b> → 값은 같고 분모만 유리수`]});
 mk('제곱근표 읽기','r,51,98,1,57,행(×0.1);c,0,9,1,3,열',g=>{const r=g('r'),c=g('c');let s='';for(let i=-1;i<=1;i++)for(let j=0;j<10;j++){const v=V((r+i)/10+j/100),x=10+j*28,y=50+i*30;s+=rc(x,y,28,30,i==0&&j==c?'#FDE68A':'#F3F6F5','#DCE6E2')+tx(x+14,y+19,v.toFixed(3),'#16233B',8.5)}return[s+[0,1,2,3,4,5,6,7,8,9].map(j=>tx(24+j*28,18,j,'#4F46E5',10)).join(''),`√${(r/10+c/100).toFixed(2)} ≈ <b>${V(r/10+c/100).toFixed(3)}</b> (행 ${(r/10).toFixed(1)} · 열 ${c})`]});
 mk('인수분해','m,1,5,1,3,m;a,1,5,1,2,a;b,1,5,1,2,b',g=>{const m=g('m'),a=g('a'),b=g('b'),k=24;return[rc(10,10,a*k,m*k,'#059669')+tx(10+a*k/2,15+m*k/2,m+'·'+a,'#fff',12)+rc(10+a*k,10,b*k,m*k,'#34D399')+tx(10+a*k+b*k/2,15+m*k/2,m+'·'+b,'#fff',12),`${m}·${a}+${m}·${b} = <b>${m}(${a}+${b})</b> = ${m*(a+b)} → 공통인수 ${m}로 묶는다`]});
-mk('곱셈공식으로 분모의 유리화','a,2,9,1,5,a;b,1,8,1,2,b',g=>{const a=g('a'),b0=g('b'),b=b0==a?b0+1:b0,u=1/(V(a)+V(b)),w=(V(a)-V(b))/(a-b);return[rc(10,35,u*400,26,'#059669')+rc(10,85,w*400,26,'#34D399')+tx(10+u*200,52,'1/(√'+a+'+√'+b+')','#fff',11)+tx(10+w*200,102,'(√'+a+'−√'+b+')/'+(a-b),'#16233B',11),`${f(u)} = ${f(w)} → 분모가 <b>${a-b}</b>(유리수)로 바뀐다`]});
+mk('곱셈공식으로 분모의 유리화','a,2,9,1,5,a;b,1,8,1,2,b',g=>{const a=g('a'),b0=g('b'),b=b0==a?b0+1:b0,u=1/(V(a)+V(b)),w=(V(a)-V(b))/(a-b);return[rc(10,35,u*400,26,'#059669')+rc(10,85,w*400,26,'#34D399')+tx(10+u*200,52,'1/(√'+a+'+√'+b+')','#fff',11)+tx(10+w*200,102,'(√'+a+'−√'+b+')/'+(a<b?'('+f(a-b)+')':a-b),'#16233B',11),`${f(u)} = ${f(w)} → 분모가 <b>${a-b}</b>(유리수)로 바뀐다`]});
 mk('복잡한 식의 인수분해','x,-4,6,1,3,x',g=>{const x=g('x'),y=(x-1)*(x-2);return[grid+para(1,1.5,-.25,'#059669')+(Math.abs(y)<6.5?ci(120+x*18,120-y*18,5,'#DB2777'):''),`x=${x}: (x+1)²−5(x+1)+6 = <b>${(x+1)**2-5*(x+1)+6}</b> · (x−1)(x−2) = <b>${y}</b> → 같다`,'0 0 240 240']});
 mk('인수분해의 활용','a,50,120,1,101,a;b,1,49,1,49,b',g=>{const a=g('a'),b=g('b'),A=a*.83,B=b*.83,ox=88,oy=24,x1=ox+A,y1=oy+A,dk='#16233B',pk='#DB2777',gn='#059669',br=(p,q,r,s,c)=>ln(p,q,r,s,c,1.3)+(p==r?ln(p-3,q,p+3,q,c,1.3)+ln(r-3,s,r+3,s,c,1.3):ln(p,q-3,p,q+3,c,1.3)+ln(r,s-3,r,s+3,c,1.3)),t1=A-B>=22;
  return[rc(ox,oy,A,A,'#059669')+rc(x1-B,y1-B,B,B,'#fff','#059669')+(t1?tx(ox+A/2,oy+(A-B)/2+4,'a²−b²','#fff',11):'')+(B>=20?tx(x1-B/2,y1-B/2+4,'b²',gn,10):'')
@@ -294,7 +300,7 @@ mk('인수분해의 활용','a,50,120,1,101,a;b,1,49,1,49,b',g=>{const a=g('a'),
  +br(ox,y1+6,x1-B,y1+6,gn)+(t1?tx(ox+(A-B)/2,y1+19,'a−b',gn,10):'')+br(x1-B,y1+6,x1,y1+6,pk)+tx(x1-B/2,y1+19,'b',pk,11)
  +br(x1+6,oy,x1+6,y1-B,gn)+(t1?tx(x1+19,oy+(A-B)/2+4,'a−b',gn,10):'')+br(x1+6,y1-B,x1+6,y1,pk)+tx(x1+19,y1-B/2+4,'b',pk,11),
  `${a}²−${b}² = (${a}+${b})(${a}−${b}) = ${a+b}×${a-b} = <b>${(a+b)*(a-b)}</b> · 큰 정사각형 한 변 a, 작은 정사각형 한 변 b`]});
-mk('이차방정식의 풀이','a,1,3,1,1,a;b,-8,8,1,-4,b;c,-8,8,1,-1,c',g=>{const a=g('a'),b=g('b'),c=g('c'),D=b*b-4*a*c;let s=grid+para(a,-b/(2*a),c-b*b/(4*a),'#7C3AED'),m;if(D>=0){const r=[(-b-V(D))/(2*a),(-b+V(D))/(2*a)];r.forEach(x=>s+=ci(120+x*18,120,5,'#DB2777'));m=`x = (${-b} ± √${D}) / ${2*a} = ${f(r[0])}, ${f(r[1])}`}else m='D&lt;0 → 실근 없음';return[s,`D=${b}²−4·${a}·${c}=${D} → ${m}`,'0 0 240 240']});
+mk('이차방정식의 풀이','a,1,3,1,1,a;b,-8,8,1,-4,b;c,-8,8,1,-1,c',g=>{const a=g('a'),b=g('b'),c=g('c'),D=b*b-4*a*c;let s=grid+para(a,-b/(2*a),c-b*b/(4*a),'#7C3AED'),m;if(D>=0){const r=[(-b-V(D))/(2*a),(-b+V(D))/(2*a)];r.forEach(x=>s+=ci(120+x*18,120,5,'#DB2777'));m=`x = (${-b} ± √${D}) / ${2*a} = ${f(r[0])}, ${f(r[1])}`}else m='D&lt;0 → 실근 없음';return[s,`D=${b<0?'('+f(b)+')':b}²−4·${a}·${c<0?'('+f(c)+')':c}=${D} → ${m}`,'0 0 240 240']});
 mk('이차방정식의 해와 중근 조건','k,0,16,1,5,k',g=>{const k=g('k'),D=36-4*k;return[grid+para(1,-3,k-9,'#7C3AED')+(D==0?ci(66,120,6,'#DB2777'):''),`x²+6x+${k}=0 → D=${D} → ${D>0?'서로 다른 두 근':D==0?'<b>중근 x=−3</b> ((6/2)²=9)':'근이 없다'}`,'0 0 240 240']});
 mk('복잡한 이차방정식의 풀이','n,0,2,1,0,곱하는 수 10ⁿ의 n',g=>{const n=g('n'),co=[.1,-.3,.2].map(v=>+(v*10**n).toFixed(2));return[tx(150,75,`${co[0]}x²${sg(co[1])}x${sg(co[2])} = 0`,'#7C3AED',22),n==0?'소수 계수 → 10의 거듭제곱을 곱해 정수로 만든다':n==1?'모두 정수 → x²−3x+2=0 → (x−1)(x−2)=0 → <b>x=1, 2</b>':'100을 곱해도 해는 그대로 x=1, 2']});
 mk('이차방정식의 활용','x,1,8,1,3,x',g=>{const x=g('x'),b0=128,k=.55,X=i=>26+i*32,t=b0-61*k,v=x*x+(x+1)**2;let s=tx(150,18,'x² + (x+1)² = 61','#7C3AED',15)+ln(10,t,290,t,'#DB2777',1,'stroke-dasharray="4"')+tx(16,t-5,'61','#DB2777',10)+ln(10,b0,290,b0,'#B8C2CF',1)+tx(12,b0+13,'x =','#6B7A90',9);
@@ -308,7 +314,7 @@ mk('계수의 부호와 식 구하기','a,-3,3,.5,1,a;b,-8,8,1,2,b;c,-8,8,1,-2,c
 mk('이차함수의 활용','x,1,9,1,3,가로 x',g=>{const x=g('x'),X=v=>20+v*26,Y=v=>140-v*4.8;let d='';for(let i=0;i<=10;i+=.5)d+=(d?'L':'M')+X(i)+' '+Y(i*(10-i));return[`<path d="${d}" fill="none" stroke="#D97706" stroke-width="2.5"/>`+ln(X(5),20,X(5),140,'#B8C2CF',1,'stroke-dasharray="4"')+ci(X(x),Y(x*(10-x)),6,'#DB2777'),`가로 ${x}, 세로 ${10-x} → 넓이 <b>${x*(10-x)}</b> · y=−(x−5)²+25, x=5일 때 최댓값 25`]});
 mk('특수각의 삼각비와 삼각형의 넓이','i,0,4,1,1,각 (0·30·45·60·90)',g=>{const i=g('i'),A=[0,30,45,60,90][i],r=A*PI/180,x=20+110*Math.cos(r),y=135-110*Math.sin(r),S=['0','1/2','√2/2','√3/2','1'],C=['1','√3/2','√2/2','1/2','0'],T=['0','√3/3','1','√3','정의 안 됨'];return[`<polygon points="20,135 ${x},135 ${x},${y}" fill="#FCE8F1" stroke="#DB2777" stroke-width="2"/>`+tx(62,128,A+'°','#DB2777',12),`∠A=${A}° → sin <b>${S[i]}</b> · cos <b>${C[i]}</b> · tan <b>${T[i]}</b>`]});
 mk('직각삼각형의 변의 길이','c,4,12,1,10,빗변 c;A,10,80,1,35,∠A',g=>{const c=g('c'),A=g('A'),r=A*PI/180,k=10,x=20+c*Math.cos(r)*k,y=135-c*Math.sin(r)*k;return[`<polygon points="20,135 ${x},135 ${x},${y}" fill="#FCE8F1" stroke="#DB2777" stroke-width="2"/>`+ra([x,135],[20,135],[x,y])+tx((20+x)/2,148,'b','#6B7A90',10)+tx(x+10,(135+y)/2,'a','#6B7A90',10),`높이 a=c·sinA=<b>${f(c*Math.sin(r))}</b> · 밑변 b=c·cosA=<b>${f(c*Math.cos(r))}</b> · tanA=a/b=${f(Math.tan(r))}`]});
-mk('일반 삼각형의 변의 길이와 높이','B,20,80,1,45,∠B;c,4,10,1,6,AB;a,8,14,1,10,BC',g=>{const B=g('B')*PI/180,c=g('c'),a=g('a'),k=12,h=c*Math.sin(B),bh=c*Math.cos(B),ch=a-bh,Ax=20+bh*k,Ay=135-h*k;return[`<polygon points="20,135 ${20+a*k},135 ${Ax},${Ay}" fill="#FCE8F1" stroke="#DB2777" stroke-width="2"/>`+ln(Ax,Ay,Ax,135,'#4F46E5',1.5,'stroke-dasharray="4"')+ra([Ax,135],[Ax,Ay],[20+a*k,135])+tx(20,148,'B','#16233B',11)+tx(20+a*k,148,'C','#16233B',11)+tx(Ax,Ay-6,'A','#16233B',11)+tx(Ax+8,(Ay+135)/2,'H','#4F46E5',10),`AH=c·sinB=${f(h)} · BH=c·cosB=${f(bh)} · CH=${a}−BH=${f(ch)} → AC=√(AH²+CH²)=<b>${f(V(h*h+ch*ch))}</b>`]});
+mk('일반 삼각형의 변의 길이와 높이','B,20,80,1,45,∠B;c,4,10,1,6,AB;a,8,14,1,10,BC',g=>{const B=g('B')*PI/180,c=g('c'),a=g('a'),k=12,h=c*Math.sin(B),bh=c*Math.cos(B),ch=a-bh,Ax=20+bh*k,Ay=135-h*k;return[`<polygon points="20,135 ${20+a*k},135 ${Ax},${Ay}" fill="#FCE8F1" stroke="#DB2777" stroke-width="2"/>`+ln(Ax,Ay,Ax,135,'#4F46E5',1.5,'stroke-dasharray="4"')+ra([Ax,135],[Ax,Ay],[20+a*k,135])+tx(20,148,'B','#16233B',11)+tx(20+a*k,148,'C','#16233B',11)+tx(Ax,Ay-6,'A','#16233B',11)+tx(Ax+8,(Ay+135)/2,'H','#4F46E5',10),`AH=c·sinB=${f(h)} · BH=c·cosB=${f(bh)} · CH=${ch<0?'BH−'+a:a+'−BH'}=${f(Math.abs(ch))} → AC=√(AH²+CH²)=<b>${f(V(h*h+ch*ch))}</b>`]});
 mk('사각형의 넓이','a,2,8,1,5,a;b,2,8,1,3,b;x,20,160,1,60,x°',g=>{const a=g('a'),b=g('b'),X=g('x'),x=X*PI/180,U=[[0,0],[a,0],[a+b*Math.cos(x),-b*Math.sin(x)],[b*Math.cos(x),-b*Math.sin(x)]],F=fit(U,300,150,26),[P,R,W,Q]=U.map(F),i='#16233B',dd=(u,v)=>Math.hypot(u[0]-v[0],u[1]-v[1]),rr=(V,A,B)=>Math.max(8,Math.min(18,.3*Math.min(dd(V,A),dd(V,B))));return[poly([P,R,W,Q],'#DB2777')+tk(P,R,1,i)+tk(Q,W,1,i)+tk(P,Q,2,i)+tk(R,W,2,i)+am(P,R,Q,rr(P,R,Q),'#DB2777')+am(W,Q,R,rr(W,Q,R),'#DB2777')+am(R,P,W,rr(R,P,W)-3,'#4F46E5',2)+am(Q,P,W,rr(Q,P,W)-3,'#4F46E5',2),`S = ab·sin x = ${a}·${b}·sin${X}° = <b>${f(a*b*Math.sin(x))}</b> · 같은 눈금의 변, 같은 표시의 각은 크기가 같다(마주 보는 변·각)`]});
 mk('현·접선·내접사각형','t,0,359,5,40,접점의 위치',g=>{const t=g('t'),O=[150,75],A=pc(t,O,55),d=[-Math.sin(t*PI/180),Math.cos(t*PI/180)],T=[A[0]+d[0]*45,A[1]+d[1]*45],U=[A[0]-d[0]*45,A[1]-d[1]*45];return[`<circle cx="150" cy="75" r="55" fill="none" stroke="#0D9488" stroke-width="2"/>`+ln(T[0],T[1],U[0],U[1],'#DB2777',2)+ln(O[0],O[1],A[0],A[1],'#4F46E5',2)+ra(A,O,T)+ci(A[0],A[1],4,'#DB2777')+tx(O[0],O[1]+14,'O','#16233B',11),`접선과 반지름 OA가 이루는 각 = <b>${Math.round(ang(A,O,T))}°</b> → 접선은 접점을 지나는 반지름에 수직`]});
 mk('현의 수직이등분선과 현의 길이','d,0,9,1,6,중심에서 거리',g=>{const d=g('d'),k=7,y=75-d*k,h=V(100-d*d)*k,L=[150-h,y],R=[150+h,y],M=[150,y],O=[150,75];return[`<circle cx="150" cy="75" r="70" fill="none" stroke="#0D9488" stroke-width="2"/>`+ln(L[0],y,R[0],y,'#DB2777',2.5)+ln(150,75,150,y,'#4F46E5',1.5,'stroke-dasharray="4"')+ci(150,75,3,'#16233B')+ci(150,y,3,'#DB2777')+tk(L,M,2,'#DB2777')+tk(M,R,2,'#DB2777')+ra(M,O,R,'#4F46E5')+tx(158,75-d*k/2+4,d,'#4F46E5',10),`반지름 10, 거리 ${d} → 현의 길이 = 2√(10²−${d}²) = <b>${f(2*V(100-d*d))}</b> · 수직(직각 표시)이면 양쪽 길이가 같다(같은 눈금)`]});
@@ -353,6 +359,177 @@ fx(document.querySelector('main'));
  $('#ib1').onclick=()=>{N=Math.max(2,N-1)};$('#ib2').onclick=()=>{N=Math.min(24,N+1)};$('#ib3').onclick=()=>{prog=0};
  $('#ist').innerHTML='<span>'+document.querySelectorAll('.cb').length+' 단원</span><span>'+document.querySelectorAll('.concept').length+' 개념</span><span>'+document.querySelectorAll('.lab').length+' 체험</span>';
  requestAnimationFrame(frame)})();
+// ── 체험 설명: 슬라이더가 무엇을 바꾸는지 ──
+(function(){
+const R=x=>f(x), up=(o,x)=>x>o?'커져서':'작아져서', D2R=Math.PI/180;
+const sh=a=>a>0?'아래로 볼록(∪)':'위로 볼록(∩)', nz=a=>a||0.5;
+const zero=(v)=>v.a===0?' (a=0은 이차함수가 아니라서 그림은 a=0.5로 대신 그려요.)':'';
+const roots=(a,b,c)=>{const D=b*b-4*a*c;return D>0?'x축과 두 점에서 만나요(근 2개)':D===0?'x축에 딱 한 점에서 닿아요(중근)':'x축과 만나지 않아요(근 없음)'};
+const vtx=(a,b,c)=>`(${R(-b/(2*a))}, ${R(c-b*b/(4*a))})`;
+// 제목: [관찰할 것, {슬라이더: 설명}, 바꿨을 때 문장(이름,이전,지금,전체값)]
+const G={
+'제곱근의 뜻과 성질':['위: 수직선의 파란 점(+√a)과 분홍 점(−√a) · 아래: 넓이가 a인 정사각형',
+ {a:'정사각형의 <b>넓이</b>. 키우면 두 점이 0에서 멀어지고 정사각형이 커져요.'},
+ (n,o,x)=>`넓이가 ${o} → ${x}, 한 변(√a)은 ${R(Math.sqrt(o))} → <b>${R(Math.sqrt(x))}</b>. 두 점은 0에서 양쪽으로 같은 거리예요.`],
+'곱셈공식':['한 변이 a+b인 큰 정사각형이 네 조각(a², ab, ab, b²)으로 나뉘어요',
+ {a:'진한 초록 <b>a²</b>의 한 변',b:'청록 <b>b²</b>의 한 변'},
+ (n,o,x,v)=>`${n}가 ${o} → ${x}: ${n==='a'?'a²':'b²'} 넓이는 ${o*o} → <b>${x*x}</b>, 연두색 ab 두 조각은 각각 <b>${v.a*v.b}</b>. 전체 = ${(v.a+v.b)**2}`],
+'판별식과 근·계수의 관계':['보라 곡선이 가로축(x축)과 만나는 분홍 점이 <b>근</b>이에요. 주황 점=꼭짓점, 초록 점=y절편',
+ {a:'곡선의 <b>벌어진 방향과 폭</b> (+면 ∪, −면 ∩)',b:'<b>축(점선)의 위치</b> (꼭짓점이 함께 이동)',c:'곡선을 <b>위아래로</b> 이동 (초록 점의 높이)'},
+ (n,o,x,v)=>{const a=nz(v.a);return (n==='a'?`지금 곡선은 ${sh(a)}. `:n==='b'?`축이 x=${R(-v.b/(2*a))}로 옮겨졌어요. `:`y절편이 ${R(o)} → ${R(x)}(으)로 ${x>o?'올라갔어요':'내려갔어요'}. `)+`D=${R(v.b*v.b-4*a*v.c)} → <b>${roots(a,v.b,v.c)}</b>.`+zero(v)}],
+'y=a(x−p)²+q 의 그래프':['분홍 점이 꼭짓점 (p, q), 주황 점선이 축이에요',
+ {a:'<b>모양</b>: 부호는 볼록 방향, |a|가 클수록 좁아져요',p:'꼭짓점을 <b>좌우</b>로 이동',q:'꼭짓점을 <b>위아래</b>로 이동'},
+ (n,o,x,v)=>(n==='a'?`꼭짓점은 그대로, 모양만 바뀌어 ${sh(nz(x))}이에요.`:n==='p'?`그래프 전체가 ${x>o?'오른쪽':'왼쪽'}으로 ${Math.abs(x-o)}칸, 축은 x=${x}.`:`그래프 전체가 ${x>o?'위':'아래'}로 ${Math.abs(x-o)}칸, ${nz(v.a)>0?'최솟값':'최댓값'}이 ${x}.`)+zero(v)],
+'삼각비의 뜻':['빗변 길이는 고정하고 ∠A만 바꿔요. 높이와 밑변이 어떻게 변하는지 보세요',
+ {t:'<b>∠A의 크기</b>. 키우면 높이는 길어지고 밑변은 짧아져요.'},
+ (n,o,x)=>`∠A ${o}° → ${x}°: sin ${R(Math.sin(o*D2R))} → <b>${R(Math.sin(x*D2R))}</b>(높이 비율), cos ${R(Math.cos(o*D2R))} → <b>${R(Math.cos(x*D2R))}</b>(밑변 비율)`],
+'원주각과 중심각':['분홍색 ∠APB가 원주각, 남색 ∠AOB가 중심각이에요',
+ {t:'원 위의 점 <b>P의 위치</b>. A, B는 고정돼요.'},
+ ()=>`P가 움직여 선분 PA, PB의 길이는 변했지만 <b>∠APB의 크기는 그대로</b>예요. 점 Q의 각과도 같아요.`],
+'대푯값: 평균·중앙값·최빈값':['보라 점 5개가 자료, 분홍 삼각형=평균, 초록 선=중앙값',
+ {x:'자료 4, 5, 6, 7, □ 중 <b>마지막 값 □</b>'},
+ (n,o,x)=>`마지막 값 ${o} → ${x}: 평균은 ${R((22+o)/5)} → <b>${R((22+x)/5)}</b>로 따라 움직이고, 중앙값은 <b>6 그대로</b>예요. (평균은 극단값에 끌려가요)`],
+'무리수와 근호의 계산':['파란 점이 √n의 위치, 분홍 선이 <b>소수부분</b>이에요',
+ {n:'근호 안의 수 <b>n</b>'},
+ (n,o,x)=>{const r=Math.sqrt(x),k=Math.floor(r);return k*k===x?`√${x}=${k}: 점이 눈금에 딱 맞고 분홍 선이 사라져요(유리수).`:`√${x}은 ${k}와 ${k+1} 사이. 정수부분 ${k}, 분홍 선의 길이 <b>${R(r-k)}</b>가 소수부분이에요.`}],
+'무리수를 수직선 위에 나타내기':['파란 직각삼각형의 빗변을 분홍 점선으로 돌려 수직선에 옮겨요',
+ {a:'삼각형의 <b>가로</b> 길이',b:'삼각형의 <b>세로</b> 길이'},
+ (n,o,x,v)=>`${n==='a'?'가로':'세로'} ${o} → ${x}: 빗변이 <b>√${v.a*v.a+v.b*v.b}</b> ≈ ${R(Math.hypot(v.a,v.b))}가 되고, 분홍 점 P도 그 위치로 옮겨져요.`],
+'제곱근의 곱셈·나눗셈, 덧셈·뺄셈':['파란 직사각형의 가로가 √p, 세로가 √q, 넓이가 √(pq)예요',
+ {p:'<b>가로</b> √p',q:'<b>세로</b> √q'},
+ (n,o,x,v)=>`${n==='p'?'가로':'세로'}가 √${o} → √${x}로 ${x>o?'길어져':'짧아져'}, 넓이 √${v.p}×√${v.q} = <b>√${v.p*v.q}</b>`],
+'분모의 유리화':['위(파랑)는 a/√b, 아래(초록)는 a√b/b. 두 막대의 <b>길이가 같은지</b> 보세요',
+ {a:'<b>분자</b> a',b:'분모의 근호 안 <b>b</b>'},
+ (n,o,x,v)=>`${n} ${o} → ${x}: 두 막대가 똑같이 ${(n==='a')===(x>o)?'길어져요':'짧아져요'}. 둘 다 <b>${R(v.a/Math.sqrt(v.b))}</b> → 모양만 다르고 같은 수예요.`],
+'제곱근표 읽기':['노란 칸이 지금 읽는 값이에요 (가운데 줄 = 선택한 행)',
+ {r:'<b>행</b>: 앞 두 자리 (51 → 5.1)',c:'<b>열</b>: 소수 둘째 자리 (0~9)'},
+ (n,o,x,v)=>`${n==='r'?'행이 바뀌어 표의 숫자들이 위아래로 넘어가요.':'노란 칸이 '+(x>o?'오른쪽':'왼쪽')+'으로 이동했어요.'} √${(v.r/10+v.c/100).toFixed(2)} ≈ <b>${Math.sqrt(v.r/10+v.c/100).toFixed(3)}</b>`],
+'인수분해':['두 직사각형 m×a, m×b가 세로 m을 <b>함께</b> 써요. 합치면 m×(a+b)',
+ {m:'공통인 <b>세로</b>(공통인수)',a:'진한 초록의 <b>가로</b>',b:'연한 초록의 <b>가로</b>'},
+ (n,o,x,v)=>`${n==='m'?'두 조각의 높이가 함께':n==='a'?'진한 초록의 가로가':'연한 초록의 가로가'} ${up(o,x)}, ${v.m}×${v.a}+${v.m}×${v.b} = ${v.m}×${v.a+v.b} = <b>${v.m*(v.a+v.b)}</b>`],
+'곱셈공식으로 분모의 유리화':['유리화 전(위)과 후(아래) 막대의 <b>길이가 같은지</b> 보세요',
+ {a:'첫째 근호 안의 수',b:'둘째 근호 안의 수 (a와 같으면 분모가 0이 되므로 b+1로 계산)'},
+ (n,o,x,v)=>{const b=v.b===v.a?v.b+1:v.b;return `${n} ${o} → ${x}: 두 막대 길이가 함께 <b>${R(1/(Math.sqrt(v.a)+Math.sqrt(b)))}</b>. 분모는 ${v.a}−${b} = <b>${v.a-b}</b>`}],
+'인수분해 공식 눈으로 확인하기':['네 타일 x², ax, bx, ab를 붙이면 가로 x+a, 세로 x+b인 직사각형',
+ {a:'오른쪽으로 늘어나는 <b>가로</b> a',b:'아래로 늘어나는 <b>세로</b> b'},
+ (n,o,x,v)=>`${n==='a'?'가로':'세로'}가 ${up(o,x)} 식이 x²+<b>${v.a+v.b}</b>x+<b>${v.a*v.b}</b>로 바뀌어요. (가운데=합, 끝=곱)`],
+'복잡한 식의 인수분해':['초록 곡선 위의 분홍 점이 x를 넣었을 때의 식의 값이에요',
+ {x:'식에 <b>대입하는 값</b> x'},
+ (n,o,x)=>{const y=(x-1)*(x-2);return `x=${x}: 인수분해 전과 후 모두 <b>${y}</b>. ${y===0?'값이 0 → x축 위의 점이에요.':Math.abs(y)>=6.5?'값이 커서 점은 화면 밖에 있어요.':'점이 곡선을 따라 움직여요.'}`}],
+'인수분해의 활용':['큰 정사각형(a²)에서 흰 정사각형(b²)을 뺀 초록 부분이 a²−b²',
+ {a:'큰 정사각형의 <b>한 변</b>',b:'빼내는 흰 정사각형의 <b>한 변</b>'},
+ (n,o,x,v)=>`${n==='a'?'큰 정사각형이':'빼는 흰 부분이'} ${up(o,x)}, 남는 넓이 = ${v.a+v.b}×${v.a-v.b} = <b>${(v.a+v.b)*(v.a-v.b)}</b>`],
+'이차방정식의 풀이':['곡선이 x축과 만나는 분홍 점의 x좌표가 방정식의 <b>해</b>예요',
+ {a:'곡선의 <b>폭</b>',b:'곡선의 <b>좌우 위치</b>(꼭짓점)',c:'곡선의 <b>위아래 위치</b>'},
+ (n,o,x,v)=>`${n} ${o} → ${x}: 꼭짓점이 ${vtx(v.a,v.b,v.c)}, <b>${roots(v.a,v.b,v.c)}</b>.`],
+'이차방정식의 해와 중근 조건':['곡선 y=x²+6x+k가 x축과 몇 번 만나는지 보세요',
+ {k:'<b>상수항</b> k. 곡선을 위아래로 움직여요.'},
+ (n,o,x)=>`곡선이 ${x>o?'위로':'아래로'} ${Math.abs(x-o)}칸 → <b>${roots(1,6,x)}</b>. 딱 닿는 순간은 k=9예요.`],
+'복잡한 이차방정식의 풀이':['식의 <b>모양</b>만 바뀌고 해는 그대로인지 보세요',
+ {n:'양변에 <b>10ⁿ</b>을 곱해요 (0→1, 1→10, 2→100)'},
+ (n,o,x)=>`양변 전체에 <b>${10**x}</b>을 곱했어요. 계수는 달라져도 해는 x=1, 2 그대로!`],
+'이차방정식의 활용':['막대 높이 = x²+(x+1)². 분홍 점선(61)에 닿는 x를 찾으세요',
+ {x:'작은 자연수 <b>x</b>를 직접 넣어 보기'},
+ (n,o,x)=>{const s=x*x+(x+1)**2;return `x=${x}의 막대가 강조돼요. 값 <b>${s}</b> ${s===61?'= 61, 초록색으로 바뀌면 정답!':s<61?'< 61, 더 키워 보세요.':'> 61, 줄여 보세요.'}`}],
+'일반형과 식 구하기':['분홍 점=꼭짓점, 초록 점=y절편, 점선=축',
+ {a:'<b>모양</b>(볼록 방향·폭)',b:'<b>축과 꼭짓점의 위치</b>',c:'<b>y절편</b>(위아래 이동)'},
+ (n,o,x,v)=>`${n} ${o} → ${x}: 꼭짓점이 <b>${vtx(nz(v.a),v.b,v.c)}</b>, ${sh(nz(v.a))}, y절편 ${v.c}.`+zero(v)],
+'이차함수의 뜻과 y=ax²의 그래프':['분홍 점들(x=±1, ±2)의 높이가 어떻게 변하는지 보세요',
+ {a:'x²에 곱하는 수. <b>볼록 방향과 폭</b>'},
+ (n,o,x,v)=>`${sh(nz(x))}. x=1일 때 y=<b>${nz(x)}</b>, |a|가 ${Math.abs(nz(x))>Math.abs(nz(o))?'커져서 더 좁아졌어요':Math.abs(nz(x))<Math.abs(nz(o))?'작아져서 더 넓어졌어요':'같아서 폭은 그대로이고 위아래만 뒤집혔어요'}.`+zero(v)],
+'그래프의 평행이동':['회색 점선 y=x²(원본)과 주황 곡선(이동한 것)을 비교하세요',
+ {p:'<b>좌우</b> 이동 거리',q:'<b>위아래</b> 이동 거리'},
+ (n,o,x,v)=>`모양은 그대로, ${x>o?(n==='p'?'오른쪽':'위'):(n==='p'?'왼쪽':'아래')}으로 ${Math.abs(x-o)}칸 → 꼭짓점 <b>(${v.p}, ${v.q})</b>`],
+'그래프의 대칭이동':['회색 점선=원래 그래프, 주황 곡선=대칭이동한 그래프',
+ {a:'원래 그래프의 <b>모양</b>',p:'원래 꼭짓점의 <b>x좌표</b>',q:'원래 꼭짓점의 <b>y좌표</b>',m:'<b>보기 선택</b>: 0=원래만, 1=x축 대칭, 2=y축 대칭'},
+ (n,o,x,v)=>(v.m===0?'원래 그래프만 보여요. 마지막 슬라이더를 1이나 2로 옮겨 보세요.':v.m===1?`x축으로 접은 모양: 꼭짓점 (${v.p}, ${v.q}) → <b>(${v.p}, ${-v.q})</b>, 볼록 방향 반대`:`y축으로 접은 모양: 꼭짓점 (${v.p}, ${v.q}) → <b>(${-v.p}, ${v.q})</b>, 볼록 방향 그대로`)+zero(v)],
+'계수의 부호와 식 구하기':['점선(축)이 y축의 왼쪽/오른쪽인지, 초록 점(y절편)이 위/아래인지 보세요',
+ {a:'<b>볼록 방향</b>',b:'<b>축의 위치</b> (a와 함께 결정)',c:'<b>y절편</b>의 높이'},
+ (n,o,x,v)=>{const a=nz(v.a),p=-v.b/(2*a);return `${sh(a)}, 축은 ${p===0?'y축':p<0?'y축 <b>왼쪽</b>':'y축 <b>오른쪽</b>'}, y절편 ${v.c}.`+zero(v)}],
+'이차함수의 활용':['곡선의 높이가 직사각형의 <b>넓이</b>예요 (가로+세로=10)',
+ {x:'직사각형의 <b>가로</b> (세로는 10−x)'},
+ (n,o,x)=>`가로 ${x}, 세로 ${10-x} → 넓이 ${o*(10-o)} → <b>${x*(10-x)}</b>. ${x===5?'꼭대기에 도착! 최댓값이에요.':'x=5에 가까울수록 커져요.'}`],
+'특수각의 삼각비와 삼각형의 넓이':['각이 바뀔 때 삼각형 모양과 sin·cos·tan 값을 함께 보세요',
+ {i:'<b>각도 선택</b>: 0→0°, 1→30°, 2→45°, 3→60°, 4→90°'},
+ (n,o,x)=>`∠A=${[0,30,45,60,90][x]}°. ${x===0?'높이가 0이라 선분처럼 납작해요.':x===4?'밑변이 0이라 세로 선분이 되고 tan은 정할 수 없어요.':'각이 클수록 높이↑ 밑변↓'}`],
+'직각삼각형의 변의 길이':['a=높이, b=밑변, c=빗변',
+ {c:'<b>빗변</b> 길이 (모양은 그대로, 크기 변화)',A:'<b>∠A</b> (모양 변화)'},
+ (n,o,x,v)=>`${n==='c'?'삼각형이 닮은 모양으로 '+(x>o?'확대':'축소')+'돼요. tanA는 그대로.':'빗변은 그대로, 각이 '+up(o,x)+' 모양이 바뀌어요.'} 높이 <b>${R(v.c*Math.sin(v.A*D2R))}</b>, 밑변 <b>${R(v.c*Math.cos(v.A*D2R))}</b>`],
+'일반 삼각형의 변의 길이와 높이':['남색 점선 AH가 수선(높이). 직각삼각형 두 개로 나눠 AC를 구해요',
+ {B:'<b>∠B</b> (A의 위치가 변해요)',c:'변 <b>AB</b>의 길이',a:'밑변 <b>BC</b>의 길이 (점 C가 이동)'},
+ (n,o,x,v)=>{const h=v.c*Math.sin(v.B*D2R),ch=v.a-v.c*Math.cos(v.B*D2R);return `${n==='a'?'점 C가 '+(x>o?'멀어져':'가까워져')+' 높이는 그대로예요.':'점 A가 움직여 높이 AH가 변해요.'} AH=${R(h)}, CH=${R(Math.abs(ch))} → AC=<b>${R(Math.hypot(h,ch))}</b>`}],
+'삼각형의 넓이':['분홍 삼각형의 넓이가 S예요. A는 고정된 꼭짓점',
+ {b:'변 <b>AC</b>의 길이',c:'변 <b>AB</b>(밑변)의 길이',A:'두 변 사이의 <b>끼인각</b>'},
+ (n,o,x,v)=>`${n==='A'?'점 C가 A를 중심으로 돌아 높이가 변해요. '+(x===90?'90°일 때 넓이가 가장 커요!':'90°에 가까울수록 넓어요.'):'변이 '+up(o,x)+' 넓이도 같은 비율로 변해요.'} S=<b>${R(v.b*v.c*Math.sin(v.A*D2R)/2)}</b>`],
+'사각형의 넓이':['마주 보는 변과 각이 같은 <b>평행사변형</b>으로 확인해요',
+ {a:'<b>가로</b> 변 a',b:'<b>비스듬한</b> 변 b',x:'두 변 사이의 <b>각</b>'},
+ (n,o,x,v)=>`${n==='x'?'기울기가 바뀌어 높이(b·sin x)가 변해요. 90°(직사각형)에서 최대.':'변 '+n+'가 '+up(o,x)+' 넓이도 함께 변해요. (그림은 화면에 맞춰 자동 확대·축소)'} S=<b>${R(v.a*v.b*Math.sin(v.x*D2R))}</b>`],
+'현·접선·내접사각형':['분홍 선=접선, 남색 선=반지름 OA',
+ {t:'원 위의 <b>접점 A의 위치</b>'},
+ ()=>`접점이 원을 따라 돌고 접선도 함께 기울지만, 둘 사이의 각은 <b>항상 90°</b>예요.`],
+'현의 수직이등분선과 현의 길이':['분홍 선=현, 남색 점선=중심에서 현까지의 거리',
+ {d:'원의 <b>중심에서 현까지의 거리</b>'},
+ (n,o,x)=>`현이 중심에서 ${x>o?'멀어져 짧아졌어요':'가까워져 길어졌어요'}: <b>${R(2*Math.sqrt(100-x*x))}</b>. ${x===0?'거리가 0이면 현은 지름!':'수선은 여전히 현을 반으로 나눠요.'}`],
+'원의 접선과 접선의 길이':['분홍 선 PA, PB가 두 접선이에요',
+ {po:'점 <b>P와 중심 O 사이의 거리</b>'},
+ (n,o,x)=>`P가 ${x>o?'멀어져':'가까워져'} 두 접선이 <b>똑같이</b> ${R(Math.sqrt(x*x-16))}이 됐어요. 접점의 직각은 그대로예요.`],
+'삼각형의 내접원과 외접사각형':['같은 색 눈금 선분끼리 길이가 같아요. 분홍 원=내접원',
+ {x:'꼭짓점 <b>A</b>에서 접점까지 (눈금 1개)',y:'꼭짓점 <b>B</b>에서 접점까지 (눈금 2개)',z:'꼭짓점 <b>C</b>에서 접점까지 (눈금 3개)'},
+ (n,o,x,v)=>{const s=v.x+v.y+v.z,S=Math.sqrt(s*v.x*v.y*v.z);return `${{x:'A',y:'B',z:'C'}[n]}에서 나온 두 선분이 <b>함께</b> ${o} → ${x}. 둘레 ${2*s}, 반지름 ${R(S/s)}, 넓이 <b>${R(S)}</b> (그림은 화면에 맞춰 조절)`}],
+'원주각의 크기와 호의 길이':['굵은 청록색이 호 AB예요',
+ {t:'<b>중심각</b> ∠AOB의 크기'},
+ (n,o,x)=>`중심각 ${o}° → ${x}°: 원주각은 <b>${x/2}°</b>(절반), 호의 길이는 ${R(2*Math.PI*3*o/360)} → <b>${R(2*Math.PI*3*x/360)}</b>(각에 비례)`],
+'원에 내접하는 사각형':['점 B, D를 옮겨도 마주 보는 각의 합이 변하는지 보세요 (A, C는 고정)',
+ {b:'원 위의 점 <b>B의 위치</b>',d:'원 위의 점 <b>D의 위치</b>'},
+ (n)=>`점 ${n.toUpperCase()}가 움직여 사각형 모양과 각 하나하나는 변하지만 <b>∠A+∠C=180°, ∠B+∠D=180°</b>는 그대로예요.`],
+'접선과 현이 이루는 각':['아래 검은 선=접선, 남색 선=현 AB',
+ {t:'<b>중심각</b> ∠AOB (점 B가 이동)'},
+ (n,o,x)=>`점 B가 이동했어요. 접선과 현의 각 = 원주각 ∠ACB = <b>${x/2}°</b> (두 분홍 표시가 항상 같아요)`],
+'산포도·상자그림·산점도':['분홍 선=평균, 파란 막대=<b>편차</b>(위는 +, 아래는 −)',
+ {x:'자료 2, 4, □ 중 <b>마지막 값 □</b>'},
+ (n,o,x)=>{const m=(6+x)/3,vr=[2,4,x].reduce((s,d)=>s+(d-m)**2,0)/3;return `마지막 값 ${o} → ${x}: 평균선이 움직여 <b>세 막대가 모두</b> 변해요. 분산 <b>${R(vr)}</b> (위·아래 편차의 합은 늘 0)`}],
+'산포도: 분산과 표준편차':['분홍 선=평균 50, 보라 점=자료 5개',
+ {s:'점 사이의 <b>간격</b>'},
+ (n,o,x)=>`평균은 50 그대로, 점들이 ${x>o?'더 멀리 퍼지고':'더 모이고'} 표준편차가 ${R(o*Math.SQRT2)} → <b>${R(x*Math.SQRT2)}</b>`],
+'사분위수와 상자그림':['색깔 네 구간마다 자료가 25%씩 들어 있어요',
+ {w1:'<b>왼쪽 수염</b>(남색) 길이',w2:'<b>상자 왼쪽</b>(분홍) 길이',w3:'<b>상자 오른쪽</b>(주황) 길이',w4:'<b>오른쪽 수염</b>(초록) 길이'},
+ (n,o,x)=>`${+n[1]}번째 구간이 ${x>o?'길어졌어요 → 자료가 더 <b>넓게 퍼짐</b>':'짧아졌어요 → 자료가 더 <b>빽빽하게 모임</b>'}. 자료의 비율은 여전히 25%예요. (뒤쪽 눈금은 함께 밀려요)`],
+'근과 계수의 관계':['분홍 점 두 개가 근 α, β예요. 두 근을 정하면 식이 거꾸로 만들어져요',
+ {p:'첫째 근 <b>α</b>의 위치',q:'둘째 근 <b>β</b>의 위치'},
+ (n,o,x,v)=>`${n==='p'?'α':'β'} ${o} → ${x}: 곡선도 그 점을 지나도록 이동해요. 합 <b>${v.p+v.q}</b> → x의 계수는 <b>${R(-(v.p+v.q))}</b>(부호 반대), 곱 <b>${R(v.p*v.q)}</b> → 상수항`],
+'산점도와 상관관계':['점들이 오른쪽 위/아래 중 어느 쪽으로 향하는지 보세요',
+ {k:'점들의 <b>기울어진 경향</b> (+1: 오른쪽 위, −1: 오른쪽 아래)'},
+ (n,o,x)=>x>.25?'점들이 <b>오른쪽 위</b>로 향해요 → 양의 상관관계':x<-.25?'점들이 <b>오른쪽 아래</b>로 향해요 → 음의 상관관계':'점들이 뚜렷한 방향 없이 흩어져요 → 상관관계 없음']
+};
+document.querySelectorAll('.lab').forEach(lb=>{
+ const title=lb.closest('.concept').querySelector('h3').textContent,d=G[title];
+ if(!d){console.warn('설명 없음',title);return}
+ const [watch,desc,say]=d,ins=[...lb.querySelectorAll('input')],prev={},rows={};
+ const box=document.createElement('div');box.className='gd';
+ box.innerHTML=`<p>👀 <b>볼 곳</b> ${watch}</p><ul>`+ins.map(i=>`<li data-k="${i.name}"><span class="key">${i.parentElement.firstChild.textContent.trim()}</span><span>${desc[i.name]}</span></li>`).join('')+'</ul>';
+ lb.querySelector('svg').before(box);
+ const now=document.createElement('div');now.className='now';now.setAttribute('aria-live','polite');
+ now.textContent='👆 슬라이더를 움직이면 무엇이 달라졌는지 여기에 나와요.';
+ lb.querySelector('.ctl').after(now);
+ ins.forEach(i=>{prev[i.name]=+i.value;rows[i.name]=box.querySelector(`[data-k="${i.name}"]`)});
+ ins.forEach(i=>i.addEventListener('input',()=>{
+  const n=i.name,o=prev[n],x=+i.value,v={};if(o===x)return;
+  ins.forEach(e=>v[e.name]=+e.value);
+  Object.values(rows).forEach(r=>r.classList.remove('on'));rows[n].classList.add('on');
+  now.innerHTML='🔄 <b>방금 바뀐 것</b> · '+say(n,o,x,v);fx(now);prev[n]=x}));
+ fx(box);
+});
+// a=0 건너뛰기 · 계수 1 생략 · 화면 밖 점 안내
+document.querySelectorAll('.lab').forEach(lb=>{
+ const a=lb.querySelector('input[name=a]');
+ if(a&&+a.min<0){let last=+a.value;lb.addEventListener('input',e=>{if(e.target!==a)return;if(+a.value===0)a.value=last>0?-a.step:+a.step;last=+a.value},true)}
+ const tidy=()=>{const ro=lb.querySelector('.ro'),w=document.createTreeWalker(ro,NodeFilter.SHOW_TEXT);let n;
+  while(n=w.nextNode())n.nodeValue=n.nodeValue.replace(/(^|[=\s])([−-]?)1(?=x|\(x)/g,'$1$2');
+  const sv=lb.querySelector('svg');
+  if(sv.getAttribute('viewBox')==='0 0 240 240'&&[...sv.querySelectorAll('circle')].some(c=>{const x=+c.getAttribute('cx'),y=+c.getAttribute('cy');return x<0||x>240||y<0||y>240}))ro.append(' ※ 일부 점은 그래프 범위 밖이라 안 보여요.')};
+ lb.querySelectorAll('input').forEach(i=>i.addEventListener('input',tidy));tidy();
+});
+})();
 // 목차·진행바
 const L=[...document.querySelectorAll('.side a')],M={};L.forEach(a=>M[a.hash.slice(1)]=a);
 new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){L.forEach(a=>a.classList.remove('on'));M[e.target.id].classList.add('on')}}),{rootMargin:'-15% 0px -70% 0px'}).observe&&document.querySelectorAll('.concept').forEach(c=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){L.forEach(a=>a.classList.remove('on'));M[c.id].classList.add('on')}}),{rootMargin:'-15% 0px -70% 0px'}).observe(c));
